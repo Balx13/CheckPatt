@@ -28,6 +28,7 @@ use crate::app::App;
 use crate::ui::messages::{Message, About};
 use iced_aw::{menu_bar, menu};
 
+
 #[derive(Clone, Copy)]
 pub struct TitlebarStyle {
     background: Color,
