@@ -17,7 +17,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
 
-
+use std::string::ToString;
 use app::App;
 
 mod core;
@@ -25,6 +25,8 @@ mod app;
 mod ui;
 
 use ui::messages::Message;
+
+const APPLICATION_ID: &str = "org.balx13.checkpatt";
 
 pub fn run() -> iced::Result {
     let default_text_size = App::default_text_size() as f32;

@@ -1,30 +1,683 @@
 
-THIRD-PARTY SOFTWARE LICENSES AND NOTICES
+================================================================================
+THIRD-PARTY SOFTWARE LICENSES
 ================================================================================
 
-APPLICATION LICENSE
+Project: CheckPatt
+Copyright (C) Balx13 (Balázs André)
+
+This document contains the licenses and notices for third-party software
+components included in CheckPatt.
+
 --------------------------------------------------------------------------------
-This application is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
+1. APPLICATION LICENSE
+--------------------------------------------------------------------------------
+
+CheckPatt is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.
 
 The complete GNU General Public License version 3 is provided separately
 in the accompanying LICENSE file.
 
-SOURCE CODE REPOSITORIES
 --------------------------------------------------------------------------------
-GitHub:   https://github.com/felhasznaloneved/projekted
-Codeberg: https://codeberg.org/felhasznaloneved/projekted
+2. SOURCE CODE REPOSITORIES
+--------------------------------------------------------------------------------
 
-THIRD-PARTY COMPONENTS
-================================================================================
+GitHub:
+https://github.com/Balx13/CheckPatt
 
-This application incorporates third-party open-source components.
-Each component remains subject to its applicable license terms.
+Codeberg:
+https://codeberg.org/Balx13/CheckPatt
 
-The following sections identify the crates using each license.
-Each license text is included only once, even if multiple crates use it.
+THIRD-PARTY-LICENSES.txt (this file):
+https://codeberg.org/Balx13/CheckPatt/src/branch/main/THIRD-PARTY-LICENSES.txt
+or
+https://github.com/Balx13/CheckPatt/blob/main/THIRD-PARTY-LICENSES.txt
+
+--------------------------------------------------------------------------------
+3. THIRD-PARTY COMPONENT SUMMARY
+--------------------------------------------------------------------------------
+
+The following third-party crates are included in this application.
+
+        - mundy (v0.2.3) [Apache-2.0]
+        - codespan-reporting (v0.12.0) [Apache-2.0]
+        - self_cell (v1.3.0) [Apache-2.0]
+        - unicode-linebreak (v0.1.5) [Apache-2.0]
+        - gethostname (v1.1.0) [Apache-2.0]
+        - glutin_wgl_sys (v0.6.1) [Apache-2.0]
+        - dpi (v0.1.2) [Apache-2.0]
+        - winit (v0.30.13) [Apache-2.0]
+        - clipboard_macos (v0.1.1) [Apache-2.0]
+        - clipboard_wayland (v0.2.2) [Apache-2.0]
+        - ab_glyph (v0.2.32) [Apache-2.0]
+        - ab_glyph_rasterizer (v0.1.10) [Apache-2.0]
+        - aws-lc-sys (v0.47.0) [Apache-2.0]
+        - dunce (v1.0.5) [Apache-2.0]
+        - gl_generator (v0.14.0) [Apache-2.0]
+        - khronos_api (v3.1.0) [Apache-2.0]
+        - lichess-api (v1.0.0) [Apache-2.0]
+        - owned_ttf_parser (v0.25.1) [Apache-2.0]
+        - ryu (v1.0.23) [Apache-2.0]
+        - spirv (v0.3.0+sdk-1.3.268.0) [Apache-2.0]
+        - sync_wrapper (v1.0.2) [Apache-2.0]
+        - arrayref (v0.3.9) [BSD-2-Clause]
+        - encoding_rs (v0.8.44) [BSD-3-Clause]
+        - tiny-skia-path (v0.11.4) [BSD-3-Clause]
+        - tiny-skia-path (v0.12.0) [BSD-3-Clause]
+        - tiny-skia (v0.11.4) [BSD-3-Clause]
+        - tiny-skia (v0.12.0) [BSD-3-Clause]
+        - subtle (v2.6.1) [BSD-3-Clause]
+        - aws-lc-sys (v0.47.0) [BSD-3-Clause]
+        - encoding_rs (v0.8.44) [BSD-3-Clause]
+        - error-code (v3.4.0) [BSL-1.0]
+        - clipboard-win (v5.4.1) [BSL-1.0]
+        - hexf-parse (v0.2.1) [CC0-1.0]
+        - tiny-keccak (v2.0.2) [CC0-1.0]
+        - webpki-root-certs (v1.0.12) [CDLA-Permissive-2.0]
+        - rpgn (v0.8.1) [GPL-3.0]
+        - pgn-reader (v0.26.0) [GPL-3.0-or-later]
+        - shakmaty (v0.27.3) [GPL-3.0-or-later]
+        - CheckPatt (v0.1.0) [GPL-3.0-or-later]
+        - pgn-reader (v0.29.2) [GPL-3.0-or-later]
+        - shakmaty-syzygy (v0.28.1) [GPL-3.0-or-later]
+        - shakmaty (v0.30.3) [GPL-3.0-or-later]
+        - shakmaty-uci (v0.2.0) [GPL-3.0-or-later]
+        - shakmaty-uci (v0.2.0) [GPL-3.0-or-later]
+        - untrusted (v0.9.0) [ISC]
+        - libloading (v0.8.9) [ISC]
+        - rustls-webpki (v0.103.17) [ISC]
+        - aws-lc-rs (v1.19.0) [ISC]
+        - aws-lc-sys (v0.47.0) [ISC]
+        - rustybuzz (v0.20.1) [MIT]
+        - uds_windows (v1.2.1) [MIT]
+        - harfrust (v0.3.2) [MIT]
+        - cfg_aliases (v0.2.2) [MIT]
+        - dotenvy (v0.15.7) [MIT]
+        - wasmtimer (v0.4.3) [MIT]
+        - atomic-waker (v1.1.2) [MIT]
+        - futures-lite (v2.6.1) [MIT]
+        - sqlx-core (v0.9.1) [MIT]
+        - sqlx-macros-core (v0.9.1) [MIT]
+        - sqlx-macros (v0.9.1) [MIT]
+        - sqlx (v0.9.1) [MIT]
+        - metal (v0.32.0) [MIT]
+        - core-foundation-sys (v0.8.7) [MIT]
+        - core-foundation (v0.10.1) [MIT]
+        - core-foundation (v0.9.4) [MIT]
+        - core-graphics-types (v0.1.3) [MIT]
+        - core-graphics-types (v0.2.0) [MIT]
+        - core-graphics (v0.23.2) [MIT]
+        - euclid (v0.22.14) [MIT]
+        - hex (v0.4.3) [MIT]
+        - form_urlencoded (v1.2.3) [MIT]
+        - data-url (v0.3.2) [MIT]
+        - idna (v1.1.0) [MIT]
+        - percent-encoding (v2.3.2) [MIT]
+        - url (v2.5.9) [MIT]
+        - cc (v1.6.0) [MIT]
+        - cfg-if (v1.0.5) [MIT]
+        - cmake (v0.1.58) [MIT]
+        - find-msvc-tools (v0.1.14) [MIT]
+        - jobserver (v0.1.35) [MIT]
+        - js-sys (v0.3.106) [MIT]
+        - openssl-probe (v0.2.2) [MIT]
+        - pkg-config (v0.3.34) [MIT]
+        - scoped-tls (v1.0.1) [MIT]
+        - socket2 (v0.6.5) [MIT]
+        - wasm-bindgen-futures (v0.4.79) [MIT]
+        - wasm-bindgen-macro-support (v0.2.129) [MIT]
+        - wasm-bindgen-macro (v0.2.129) [MIT]
+        - wasm-bindgen-shared (v0.2.129) [MIT]
+        - wasm-bindgen (v0.2.129) [MIT]
+        - web-sys (v0.3.106) [MIT]
+        - mio (v1.2.5) [MIT]
+        - errno (v0.3.14) [MIT]
+        - mime (v0.3.18) [MIT]
+        - bitflags (v1.3.2) [MIT]
+        - bitflags (v2.13.2) [MIT]
+        - log (v0.4.34) [MIT]
+        - num-traits (v0.2.19) [MIT]
+        - uuid (v1.27.0) [MIT]
+        - nom (v8.0.0) [MIT]
+        - float-cmp (v0.9.0) [MIT]
+        - flate2 (v1.1.10) [MIT]
+        - hyper (v1.13.0) [MIT]
+        - either (v1.19.0) [MIT]
+        - serde_with (v3.25.0) [MIT]
+        - serde_with_macros (v3.25.0) [MIT]
+        - wayland-backend (v0.3.17) [MIT]
+        - wayland-client (v0.31.15) [MIT]
+        - wayland-cursor (v0.31.14) [MIT]
+        - wayland-protocols-experimental (v20250721.0.1) [MIT]
+        - wayland-protocols-misc (v0.3.12) [MIT]
+        - wayland-protocols-plasma (v0.3.12) [MIT]
+        - wayland-protocols-wlr (v0.3.12) [MIT]
+        - wayland-protocols (v0.32.13) [MIT]
+        - wayland-scanner (v0.31.11) [MIT]
+        - wayland-sys (v0.31.11) [MIT]
+        - winreg (v0.56.0) [MIT]
+        - ordered-float (v5.5.0) [MIT]
+        - tempfile (v3.27.0) [MIT]
+        - heck (v0.5.0) [MIT]
+        - unicode-bidi (v0.3.18) [MIT]
+        - unicode-properties (v0.1.5) [MIT]
+        - unicode-segmentation (v1.13.3) [MIT]
+        - unicode-width (v0.2.2) [MIT]
+        - quick-error (v2.0.1) [MIT]
+        - jni-sys (v0.3.1) [MIT]
+        - jni-sys (v0.4.1) [MIT]
+        - dlib (v0.5.3) [MIT]
+        - png (v0.17.16) [MIT]
+        - png (v0.18.1) [MIT]
+        - schannel (v0.1.30) [MIT]
+        - httparse (v1.10.1) [MIT]
+        - ash (v0.38.0+1.3.281) [MIT]
+        - futures-channel (v0.3.34) [MIT]
+        - futures-core (v0.3.34) [MIT]
+        - futures-executor (v0.3.34) [MIT]
+        - futures-io (v0.3.34) [MIT]
+        - futures-macro (v0.3.34) [MIT]
+        - futures-sink (v0.3.34) [MIT]
+        - futures-task (v0.3.34) [MIT]
+        - futures-util (v0.3.34) [MIT]
+        - futures (v0.3.34) [MIT]
+        - const-random-macro (v0.1.18) [MIT]
+        - const-random (v0.1.20) [MIT]
+        - hashbrown (v0.14.5) [MIT]
+        - hashbrown (v0.15.5) [MIT]
+        - hashbrown (v0.16.1) [MIT]
+        - hashbrown (v0.17.1) [MIT]
+        - serde_urlencoded (v0.7.1) [MIT]
+        - utf8parse (v0.2.2) [MIT]
+        - hyper-rustls (v0.27.10) [MIT]
+        - rustls-native-certs (v0.8.5) [MIT]
+        - rustls (v0.23.46) [MIT]
+        - lock_api (v0.4.14) [MIT]
+        - parking_lot (v0.12.5) [MIT]
+        - parking_lot_core (v0.9.12) [MIT]
+        - rustc_version (v0.4.1) [MIT]
+        - indexmap (v2.14.2) [MIT]
+        - equivalent (v1.0.2) [MIT]
+        - scopeguard (v1.2.0) [MIT]
+        - reqwest (v0.13.5) [MIT]
+        - sha2 (v0.11.2) [MIT]
+        - fnv (v1.0.7) [MIT]
+        - circular (v0.3.0) [MIT]
+        - memoffset (v0.9.1) [MIT]
+        - enumflags2_derive (v0.7.12) [MIT]
+        - plain (v0.2.3) [MIT]
+        - ron (v0.12.2) [MIT]
+        - redox_syscall (v0.4.1) [MIT]
+        - redox_syscall (v0.5.18) [MIT]
+        - redox_syscall (v0.9.4) [MIT]
+        - stable_deref_trait (v1.2.1) [MIT]
+        - foreign-types-macros (v0.2.4) [MIT]
+        - foreign-types-shared (v0.3.1) [MIT]
+        - foreign-types (v0.5.0) [MIT]
+        - h2 (v0.4.21) [MIT]
+        - http (v1.5.0) [MIT]
+        - tokio-rustls (v0.26.6) [MIT]
+        - signal-hook-registry (v1.4.8) [MIT]
+        - core_detect (v1.0.0) [MIT]
+        - enumflags2 (v0.7.12) [MIT]
+        - btoi (v0.4.3) [MIT]
+        - btoi (v0.5.0) [MIT]
+        - digest (v0.11.3) [MIT]
+        - bytes (v1.12.1) [MIT]
+        - autocfg (v1.5.1) [MIT]
+        - smithay-clipboard (v0.7.3) [MIT]
+        - kurbo (v0.10.4) [MIT]
+        - kurbo (v0.11.3) [MIT]
+        - kurbo (v0.13.1) [MIT]
+        - polycool (v0.4.0) [MIT]
+        - smallvec (v1.16.2) [MIT]
+        - pin-utils (v0.1.1) [MIT]
+        - ahash (v0.8.12) [MIT]
+        - smithay-client-toolkit (v0.19.2) [MIT]
+        - smithay-client-toolkit (v0.20.0) [MIT]
+        - calloop (v0.13.0) [MIT]
+        - calloop (v0.14.5) [MIT]
+        - svgtypes (v0.15.3) [MIT]
+        - svgtypes (v0.16.2) [MIT]
+        - ttf-parser (v0.25.1) [MIT]
+        - directories (v6.0.0) [MIT]
+        - want (v0.3.2) [MIT]
+        - dirs-sys (v0.5.0) [MIT]
+        - try-lock (v0.2.5) [MIT]
+        - block-buffer (v0.12.1) [MIT]
+        - getrandom (v0.3.4) [MIT]
+        - rand_core (v0.10.1) [MIT]
+        - zeroize (v1.9.2) [MIT]
+        - getrandom (v0.4.3) [MIT]
+        - slab (v0.4.12) [MIT]
+        - font-types (v0.10.1) [MIT]
+        - read-fonts (v0.35.0) [MIT]
+        - skrifa (v0.37.0) [MIT]
+        - presser (v0.3.1) [MIT]
+        - font-types (v0.12.7) [MIT]
+        - read-fonts (v0.41.0) [MIT]
+        - read-fonts (v0.46.0) [MIT]
+        - skrifa (v0.44.0) [MIT]
+        - skrifa (v0.49.0) [MIT]
+        - futures-intrusive (v0.5.0) [MIT]
+        - bumpalo (v3.20.3) [MIT]
+        - tracing-attributes (v0.1.31) [MIT]
+        - tracing-core (v0.1.36) [MIT]
+        - tracing (v0.1.44) [MIT]
+        - tower-layer (v0.3.3) [MIT]
+        - tower-service (v0.3.3) [MIT]
+        - tower (v0.5.3) [MIT]
+        - pico-args (v0.5.0) [MIT]
+        - clipboard_x11 (v0.4.3) [MIT]
+        - tower-http (v0.6.11) [MIT]
+        - http-body-util (v0.1.5) [MIT]
+        - http-body (v1.1.0) [MIT]
+        - chacha20 (v0.10.2) [MIT]
+        - iana-time-zone-haiku (v0.1.2) [MIT]
+        - iana-time-zone (v0.1.65) [MIT]
+        - downcast-rs (v1.2.1) [MIT]
+        - swash (v0.2.10) [MIT]
+        - zeno (v0.3.3) [MIT]
+        - yazi (v0.2.1) [MIT]
+        - document-features (v0.2.12) [MIT]
+        - litrs (v1.0.0) [MIT]
+        - memmap2 (v0.9.11) [MIT]
+        - const-oid (v0.10.3) [MIT]
+        - cpufeatures (v0.3.1) [MIT]
+        - gpu-allocator (v0.27.0) [MIT]
+        - crypto-common (v0.2.2) [MIT]
+        - renderdoc-sys (v1.1.0) [MIT]
+        - deranged (v0.3.11) [MIT]
+        - strict-num (v0.1.1) [MIT]
+        - xkeysym (v0.2.1) [MIT]
+        - hybrid-array (v0.4.15) [MIT]
+        - rustls-pki-types (v1.16.0) [MIT]
+        - calloop-wayland-source (v0.3.0) [MIT]
+        - calloop-wayland-source (v0.4.1) [MIT]
+        - cursor-icon (v1.2.0) [MIT]
+        - wayland-csd-frame (v0.3.0) [MIT]
+        - bit-set (v0.8.0) [MIT]
+        - bit-vec (v0.8.0) [MIT]
+        - hyper-util (v0.1.21) [MIT]
+        - system-configuration-sys (v0.6.0) [MIT]
+        - system-configuration (v0.7.0) [MIT]
+        - zbus (v5.19.0) [MIT]
+        - zbus_macros (v5.19.0) [MIT]
+        - zbus_names (v4.3.4) [MIT]
+        - zvariant (v5.15.0) [MIT]
+        - zvariant_derive (v5.15.0) [MIT]
+        - zcheapstr (v1.1.0) [MIT]
+        - anstream (v1.0.0) [MIT]
+        - anstyle-parse (v1.0.0) [MIT]
+        - anstyle-query (v1.1.5) [MIT]
+        - anstyle-wincon (v3.0.11) [MIT]
+        - anstyle (v1.0.14) [MIT]
+        - clap (v4.6.10) [MIT]
+        - clap_builder (v4.6.10) [MIT]
+        - clap_lex (v1.1.2) [MIT]
+        - colorchoice (v1.0.5) [MIT]
+        - config (v0.15.27) [MIT]
+        - is_terminal_polyfill (v1.70.2) [MIT]
+        - once_cell_polyfill (v1.70.2) [MIT]
+        - serde_spanned (v1.1.2) [MIT]
+        - toml (v1.1.8+spec-1.1.0) [MIT]
+        - toml_datetime (v1.1.2+spec-1.1.0) [MIT]
+        - toml_edit (v0.25.15+spec-1.1.0) [MIT]
+        - toml_parser (v1.1.5+spec-1.1.0) [MIT]
+        - toml_writer (v1.1.3+spec-1.1.0) [MIT]
+        - libc (v0.2.190) [MIT]
+        - idna_adapter (v1.2.2) [MIT]
+        - arrayvec (v0.7.8) [MIT]
+        - synstructure (v0.14.0) [MIT]
+        - ipnet (v2.12.2) [MIT]
+        - resvg (v0.45.1) [MIT]
+        - resvg (v0.50.0) [MIT]
+        - usvg (v0.45.1) [MIT]
+        - usvg (v0.50.0) [MIT]
+        - rand (v0.10.3) [MIT]
+        - iced (v0.14.0) [MIT]
+        - window_clipboard (v0.5.1) [MIT]
+        - rangemap (v1.8.0) [MIT]
+        - wasmtimer (v0.4.3) [MIT]
+        - as-raw-xcb-connection (v1.0.1) [MIT]
+        - x11rb-protocol (v0.13.2) [MIT]
+        - x11rb (v0.13.2) [MIT]
+        - softbuffer (v0.4.8) [MIT]
+        - zerocopy-derive (v0.8.59) [MIT]
+        - zerocopy (v0.8.59) [MIT]
+        - encoding_rs (v0.8.44) [MIT]
+        - multiversion_no_op (v1.0.0) [MIT]
+        - utf8_iter (v1.1.0) [MIT]
+        - utf_types (v1.0.0) [MIT]
+        - wayland-protocols (v0.32.13) [MIT]
+        - lru (v0.16.4) [MIT]
+        - fs_extra (v1.3.0) [MIT]
+        - imagesize (v0.15.0) [MIT]
+        - static_assertions (v1.1.0) [MIT]
+        - darling (v0.24.1) [MIT]
+        - darling_core (v0.24.1) [MIT]
+        - darling_macro (v0.24.1) [MIT]
+        - crc (v3.4.0) [MIT]
+        - num-format (v0.4.4) [MIT]
+        - crc32fast (v1.5.2) [MIT]
+        - ordered-multimap (v0.7.3) [MIT]
+        - crc-catalog (v2.5.0) [MIT]
+        - bytemuck (v1.25.2) [MIT]
+        - bytemuck_derive (v1.12.1) [MIT]
+        - rgb (v0.8.53) [MIT]
+        - guillotiere (v0.6.2) [MIT]
+        - raw-window-handle (v0.6.2) [MIT]
+        - convert_case (v0.6.0) [MIT]
+        - cfg_aliases (v0.2.2) [MIT]
+        - android-properties (v0.2.2) [MIT]
+        - xcursor (v0.3.11) [MIT]
+        - float_next_after (v1.0.0) [MIT]
+        - sys-locale (v0.3.2) [MIT]
+        - rustls-platform-verifier (v0.7.1) [MIT]
+        - sctk-adwaita (v0.10.1) [MIT]
+        - dlv-list (v0.5.2) [MIT]
+        - libredox (v0.1.25) [MIT]
+        - tiny-xlib (v0.2.5) [MIT]
+        - range-alloc (v0.1.5) [MIT]
+        - web-time (v1.1.0) [MIT]
+        - iced_fonts (v0.3.0) [MIT]
+        - core_maths (v0.1.1) [MIT]
+        - lilt (v0.8.2) [MIT]
+        - json5 (v1.3.8) [MIT]
+        - naga (v27.0.3) [MIT]
+        - wgpu-core-deps-apple (v27.0.0) [MIT]
+        - wgpu-core-deps-emscripten (v27.0.0) [MIT]
+        - wgpu-core-deps-windows-linux-android (v27.0.0) [MIT]
+        - wgpu-core (v27.0.3) [MIT]
+        - wgpu-hal (v27.0.4) [MIT]
+        - wgpu-types (v27.0.1) [MIT]
+        - wgpu (v27.0.1) [MIT]
+        - block2 (v0.5.1) [MIT]
+        - block2 (v0.6.2) [MIT]
+        - block (v0.1.6) [MIT]
+        - chrono (v0.4.45) [MIT]
+        - dark-light (v3.0.0) [MIT]
+        - dispatch (v0.2.0) [MIT]
+        - dpi (v0.1.2) [MIT]
+        - dry-mods (v0.1.5) [MIT]
+        - fast-concat-macro (v1.0.2) [MIT]
+        - fast-concat (v1.0.2) [MIT]
+        - gpu-alloc-types (v0.3.1) [MIT]
+        - gpu-alloc (v0.6.2) [MIT]
+        - gpu-descriptor-types (v0.2.0) [MIT]
+        - gpu-descriptor (v0.3.2) [MIT]
+        - iced_core (v0.14.0) [MIT]
+        - iced_debug (v0.14.0) [MIT]
+        - iced_fonts_macros (v0.3.0) [MIT]
+        - iced_futures (v0.14.0) [MIT]
+        - iced_graphics (v0.14.0) [MIT]
+        - iced_program (v0.14.0) [MIT]
+        - iced_renderer (v0.14.0) [MIT]
+        - iced_runtime (v0.14.0) [MIT]
+        - iced_tiny_skia (v0.14.1) [MIT]
+        - iced_wgpu (v0.14.0) [MIT]
+        - iced_widget (v0.14.2) [MIT]
+        - iced_winit (v0.14.1) [MIT]
+        - jni-macros (v0.22.4) [MIT]
+        - jni-sys-macros (v0.4.1) [MIT]
+        - jni (v0.22.4) [MIT]
+        - libm (v0.2.16) [MIT]
+        - lyon (v1.0.19) [MIT]
+        - lyon_algorithms (v1.0.22) [MIT]
+        - lyon_geom (v1.0.20) [MIT]
+        - lyon_path (v1.0.19) [MIT]
+        - lyon_tessellation (v1.0.23) [MIT]
+        - malloc_buf (v0.0.6) [MIT]
+        - ndk-context (v0.1.1) [MIT]
+        - ndk-sys (v0.6.0+11769913) [MIT]
+        - ndk (v0.9.0) [MIT]
+        - nom_permutation (v1.0.0) [MIT]
+        - objc-sys (v0.3.5) [MIT]
+        - objc2-app-kit (v0.2.2) [MIT]
+        - objc2-app-kit (v0.3.2) [MIT]
+        - objc2-cloud-kit (v0.3.2) [MIT]
+        - objc2-core-data (v0.3.2) [MIT]
+        - objc2-core-foundation (v0.3.2) [MIT]
+        - objc2-core-graphics (v0.3.2) [MIT]
+        - objc2-core-image (v0.3.2) [MIT]
+        - objc2-core-text (v0.3.2) [MIT]
+        - objc2-core-video (v0.3.2) [MIT]
+        - objc2-encode (v4.1.0) [MIT]
+        - objc2-foundation (v0.2.2) [MIT]
+        - objc2-foundation (v0.3.2) [MIT]
+        - objc2-quartz-core (v0.3.2) [MIT]
+        - objc2-ui-kit (v0.2.2) [MIT]
+        - objc2 (v0.5.2) [MIT]
+        - objc2 (v0.6.4) [MIT]
+        - profiling (v1.0.18) [MIT]
+        - r-efi (v5.3.0) [MIT]
+        - r-efi (v6.0.0) [MIT]
+        - rustls-platform-verifier-android (v0.2.0) [MIT]
+        - svg_fmt (v0.4.5) [MIT]
+        - windows-collections (v0.3.2) [MIT]
+        - windows-core (v0.58.0) [MIT]
+        - windows-core (v0.62.2) [MIT]
+        - windows-future (v0.3.2) [MIT]
+        - windows-implement (v0.58.0) [MIT]
+        - windows-implement (v0.60.2) [MIT]
+        - windows-interface (v0.58.0) [MIT]
+        - windows-interface (v0.59.3) [MIT]
+        - windows-link (v0.2.1) [MIT]
+        - windows-numerics (v0.3.1) [MIT]
+        - windows-registry (v0.6.1) [MIT]
+        - windows-result (v0.2.0) [MIT]
+        - windows-result (v0.4.1) [MIT]
+        - windows-strings (v0.1.0) [MIT]
+        - windows-strings (v0.5.1) [MIT]
+        - windows-sys (v0.52.0) [MIT]
+        - windows-sys (v0.59.0) [MIT]
+        - windows-sys (v0.61.2) [MIT]
+        - windows-targets (v0.52.6) [MIT]
+        - windows-threading (v0.2.1) [MIT]
+        - windows (v0.58.0) [MIT]
+        - windows (v0.62.2) [MIT]
+        - windows_aarch64_gnullvm (v0.52.6) [MIT]
+        - windows_aarch64_msvc (v0.52.6) [MIT]
+        - windows_i686_gnu (v0.52.6) [MIT]
+        - windows_i686_gnullvm (v0.52.6) [MIT]
+        - windows_i686_msvc (v0.52.6) [MIT]
+        - windows_x86_64_gnu (v0.52.6) [MIT]
+        - windows_x86_64_gnullvm (v0.52.6) [MIT]
+        - windows_x86_64_msvc (v0.52.6) [MIT]
+        - zune-core (v0.4.12) [MIT]
+        - zune-jpeg (v0.4.21) [MIT]
+        - objc (v0.2.7) [MIT]
+        - tokio-util (v0.7.20) [MIT]
+        - tokio (v1.54.1) [MIT]
+        - simd-adler32 (v0.3.10) [MIT]
+        - zune-core (v0.5.3) [MIT]
+        - zune-jpeg (v0.5.15) [MIT]
+        - miniz_oxide (v0.8.9) [MIT]
+        - miniz_oxide (v0.9.1) [MIT]
+        - miniz_oxide (v0.8.9) [MIT]
+        - miniz_oxide (v0.9.1) [MIT]
+        - fdeflate (v0.3.7) [MIT]
+        - image-webp (v0.2.4) [MIT]
+        - simdutf8 (v0.1.5) [MIT]
+        - android-activity (v0.6.1) [MIT]
+        - half (v2.7.1) [MIT]
+        - ident_case (v1.0.1) [MIT]
+        - linebender_resource_handle (v0.1.1) [MIT]
+        - imagesize (v0.13.0) [MIT]
+        - unicode-script (v0.5.8) [MIT]
+        - iced_aw (v0.14.1) [MIT]
+        - fontconfig-parser (v0.5.8) [MIT]
+        - wayland-protocols-plasma (v0.3.12) [MIT]
+        - async-recursion (v1.1.1) [MIT]
+        - rustc-hash (v2.1.3) [MIT]
+        - adler2 (v2.0.1) [MIT]
+        - anyhow (v1.0.105) [MIT]
+        - async-channel (v2.5.0) [MIT]
+        - async-executor (v1.14.0) [MIT]
+        - async-io (v2.6.0) [MIT]
+        - async-lock (v3.4.2) [MIT]
+        - async-process (v2.5.0) [MIT]
+        - async-signal (v0.2.14) [MIT]
+        - async-task (v4.7.1) [MIT]
+        - async-trait (v0.1.92) [MIT]
+        - atomic-waker (v1.1.2) [MIT]
+        - blocking (v1.7.0) [MIT]
+        - concurrent-queue (v2.5.0) [MIT]
+        - cryoglyph (v0.1.0) [MIT]
+        - displaydoc (v0.2.7) [MIT]
+        - endi (v1.1.1) [MIT]
+        - erased-serde (v0.4.11) [MIT]
+        - event-listener-strategy (v0.5.4) [MIT]
+        - event-listener (v5.4.2) [MIT]
+        - fastrand (v2.5.0) [MIT]
+        - futures-lite (v2.6.1) [MIT]
+        - glam (v0.25.0) [MIT]
+        - hermit-abi (v0.5.3) [MIT]
+        - itoa (v1.0.18) [MIT]
+        - khronos-egl (v6.0.0) [MIT]
+        - linux-raw-sys (v0.12.1) [MIT]
+        - linux-raw-sys (v0.4.15) [MIT]
+        - num_enum (v0.7.6) [MIT]
+        - num_enum_derive (v0.7.6) [MIT]
+        - once_cell (v1.21.4) [MIT]
+        - ordered-stream (v0.2.0) [MIT]
+        - parking (v2.2.1) [MIT]
+        - paste (v1.0.15) [MIT]
+        - pathdiff (v0.2.3) [MIT]
+        - pin-project-internal (v1.1.13) [MIT]
+        - pin-project-lite (v0.2.17) [MIT]
+        - pin-project (v1.1.13) [MIT]
+        - piper (v0.2.5) [MIT]
+        - polling (v3.11.0) [MIT]
+        - portable-atomic-util (v0.2.8) [MIT]
+        - portable-atomic (v1.15.0) [MIT]
+        - proc-macro-crate (v3.5.0) [MIT]
+        - proc-macro2 (v1.0.107) [MIT]
+        - quote (v1.0.47) [MIT]
+        - rustc-hash (v1.1.0) [MIT]
+        - rustix (v0.38.44) [MIT]
+        - rustix (v1.1.5) [MIT]
+        - rustversion (v1.0.23) [MIT]
+        - semver (v1.0.28) [MIT]
+        - serde-untagged (v0.1.9) [MIT]
+        - serde (v1.0.229) [MIT]
+        - serde_core (v1.0.229) [MIT]
+        - serde_derive (v1.0.229) [MIT]
+        - serde_json (v1.0.154) [MIT]
+        - serde_repr (v0.1.21) [MIT]
+        - simd_cesu8 (v1.2.0) [MIT]
+        - smol_str (v0.2.2) [MIT]
+        - syn (v2.0.119) [MIT]
+        - syn (v3.0.6) [MIT]
+        - thiserror-impl (v1.0.69) [MIT]
+        - thiserror-impl (v2.0.21) [MIT]
+        - thiserror (v1.0.69) [MIT]
+        - thiserror (v2.0.21) [MIT]
+        - typeid (v1.0.3) [MIT]
+        - unicode-ident (v1.0.26) [MIT]
+        - wasi (v0.11.1+wasi-snapshot-preview1) [MIT]
+        - wasip2 (v1.0.4+wasi-0.2.12) [MIT]
+        - wasm-streams (v0.5.0) [MIT]
+        - wit-bindgen (v0.57.1) [MIT]
+        - x11-dl (v2.21.0) [MIT]
+        - zmij (v1.0.23) [MIT]
+        - zvariant_utils (v4.2.0) [MIT]
+        - glow (v0.16.0) [MIT]
+        - allocator-api2 (v0.2.22) [MIT]
+        - winnow (v1.0.4) [MIT]
+        - constcat (v0.6.1) [MIT]
+        - siphasher (v1.0.4) [MIT]
+        - ctor (v0.10.1) [MIT]
+        - tinyvec (v1.13.3) [MIT]
+        - android_system_properties (v0.1.6) [MIT]
+        - tracing-core (v0.1.36) [MIT]
+        - typenum (v1.20.1) [MIT]
+        - xml-rs (v0.8.29) [MIT]
+        - rust-ini (v0.21.3) [MIT]
+        - base64 (v0.22.1) [MIT]
+        - byteorder-lite (v0.1.0) [MIT]
+        - byteorder (v1.5.0) [MIT]
+        - memchr (v2.8.3) [MIT]
+        - ucd-trie (v0.1.8) [MIT]
+        - walkdir (v2.5.0) [MIT]
+        - yaml-rust2 (v0.11.1) [MIT]
+        - strsim (v0.11.1) [MIT]
+        - combine (v4.6.8) [MIT]
+        - shlex (v2.0.1) [MIT]
+        - security-framework-sys (v2.17.0) [MIT]
+        - security-framework (v3.7.0) [MIT]
+        - gif (v0.13.3) [MIT]
+        - gif (v0.14.2) [MIT]
+        - orbclient (v0.3.55) [MIT]
+        - aws-lc-sys (v0.47.0) [MIT]
+        - webbrowser (v1.2.8) [MIT]
+        - color_quant (v1.1.0) [MIT]
+        - same-file (v1.0.6) [MIT]
+        - winapi-util (v0.1.11) [MIT]
+        - redox_users (v0.5.3) [MIT]
+        - arraydeque (v0.5.1) [MIT]
+        - simplecss (v0.2.2) [MIT]
+        - unicode-vo (v0.1.0) [MIT]
+        - roxmltree (v0.20.0) [MIT]
+        - roxmltree (v0.21.2) [MIT]
+        - xmlwriter (v0.1.0) [MIT]
+        - crossbeam-queue (v0.3.14) [MIT]
+        - crossbeam-utils (v0.8.23) [MIT]
+        - etagere (v0.2.15) [MIT]
+        - fontdb (v0.23.0) [MIT]
+        - fontdb (v0.24.0) [MIT]
+        - unicode-bidi-mirroring (v0.4.0) [MIT]
+        - unicode-ccc (v0.4.0) [MIT]
+        - async-broadcast (v0.7.2) [MIT]
+        - cosmic-text (v0.15.0) [MIT]
+        - xkbcommon-dl (v0.4.2) [MIT]
+        - android-build (v0.1.4) [MIT]
+        - base64 (v0.23.1) [MIT]
+        - harfrust (v0.15.0) [MIT]
+        - rustybuzz (v0.20.1) [MIT]
+        - weezl (v0.1.12) [MIT]
+        - crunchy (v0.2.4) [MIT]
+        - version_check (v0.9.5) [MIT]
+        - quick-xml (v0.41.0) [MIT]
+        - harfrust (v0.3.2) [MIT]
+        - hashlink (v0.11.1) [MIT]
+        - option-ext (v0.2.0) [MPL-2.0]
+        - unicode-ident (v1.0.26) [Unicode-3.0]
+        - unicode-properties (v0.1.5) [Unicode-3.0]
+        - icu_collections (v2.4.0) [Unicode-3.0]
+        - icu_locale_core (v2.4.0) [Unicode-3.0]
+        - icu_normalizer (v2.4.0) [Unicode-3.0]
+        - icu_normalizer_data (v2.4.0) [Unicode-3.0]
+        - icu_properties (v2.4.0) [Unicode-3.0]
+        - icu_properties_data (v2.4.0) [Unicode-3.0]
+        - icu_provider (v2.4.0) [Unicode-3.0]
+        - litemap (v0.8.3) [Unicode-3.0]
+        - potential_utf (v0.1.6) [Unicode-3.0]
+        - tinystr (v0.8.5) [Unicode-3.0]
+        - writeable (v0.6.4) [Unicode-3.0]
+        - yoke-derive (v0.8.4) [Unicode-3.0]
+        - yoke (v0.8.4) [Unicode-3.0]
+        - zerofrom-derive (v0.1.8) [Unicode-3.0]
+        - zerofrom (v0.1.8) [Unicode-3.0]
+        - zerotrie (v0.2.5) [Unicode-3.0]
+        - zerovec-derive (v0.11.7) [Unicode-3.0]
+        - zerovec (v0.11.9) [Unicode-3.0]
+        - slotmap (v1.1.1) [Zlib]
+        - foldhash (v0.1.5) [Zlib]
+        - foldhash (v0.2.0) [Zlib]
+
+--------------------------------------------------------------------------------
+4. THIRD-PARTY LICENSE DETAILS
+--------------------------------------------------------------------------------
+
+The following sections contain the license information and full license
+texts identified by cargo-about.
+
+Note: The same SPDX license identifier may appear multiple times if
+separate license entries are identified by cargo-about.
 
 
     ================================================================================
@@ -33,7 +686,7 @@ Each license text is included only once, even if multiple crates use it.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - mundy 0.2.3
+        - mundy v0.2.3
             Repository: https://github.com/tautropfli/mundy
 
     --------------------------------------------------------------------------------
@@ -251,11 +904,11 @@ Each license text is included only once, even if multiple crates use it.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - codespan-reporting 0.12.0
+        - codespan-reporting v0.12.0
             Repository: https://github.com/brendanzab/codespan
-        - self_cell 1.3.0
+        - self_cell v1.3.0
             Repository: https://github.com/Voultapher/self_cell
-        - unicode-linebreak 0.1.5
+        - unicode-linebreak v0.1.5
             Repository: https://github.com/axelf4/unicode-linebreak
 
     --------------------------------------------------------------------------------
@@ -472,7 +1125,7 @@ Each license text is included only once, even if multiple crates use it.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - gethostname 1.1.0
+        - gethostname v1.1.0
             Repository: https://codeberg.org/swsnr/gethostname.rs.git
 
     --------------------------------------------------------------------------------
@@ -689,7 +1342,7 @@ limitations under the License.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - glutin_wgl_sys 0.6.1
+        - glutin_wgl_sys v0.6.1
             Repository: https://github.com/rust-windowing/glutin
 
     --------------------------------------------------------------------------------
@@ -906,9 +1559,9 @@ limitations under the License.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - dpi 0.1.2
+        - dpi v0.1.2
             Repository: https://github.com/rust-windowing/winit
-        - winit 0.30.13
+        - winit v0.30.13
             Repository: https://github.com/rust-windowing/winit
 
     --------------------------------------------------------------------------------
@@ -1124,9 +1777,9 @@ limitations under the License.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - clipboard_macos 0.1.1
+        - clipboard_macos v0.1.1
             Repository: https://github.com/hecrj/window_clipboard
-        - clipboard_wayland 0.2.2
+        - clipboard_wayland v0.2.2
             Repository: https://github.com/hecrj/window_clipboard
 
     --------------------------------------------------------------------------------
@@ -1343,27 +1996,27 @@ limitations under the License.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - ab_glyph 0.2.32
+        - ab_glyph v0.2.32
             Repository: https://github.com/alexheretic/ab-glyph
-        - ab_glyph_rasterizer 0.1.10
+        - ab_glyph_rasterizer v0.1.10
             Repository: https://github.com/alexheretic/ab-glyph
-        - aws-lc-sys 0.47.0
+        - aws-lc-sys v0.47.0
             Repository: https://github.com/aws/aws-lc-rs
-        - dunce 1.0.5
+        - dunce v1.0.5
             Repository: https://gitlab.com/kornelski/dunce
-        - gl_generator 0.14.0
+        - gl_generator v0.14.0
             Repository: https://github.com/brendanzab/gl-rs/
-        - khronos_api 3.1.0
+        - khronos_api v3.1.0
             Repository: https://github.com/brendanzab/gl-rs/
-        - lichess-api 1.0.0
+        - lichess-api v1.0.0
             Repository: https://github.com/ion232/lichess-api
-        - owned_ttf_parser 0.25.1
+        - owned_ttf_parser v0.25.1
             Repository: https://github.com/alexheretic/owned-ttf-parser
-        - ryu 1.0.23
+        - ryu v1.0.23
             Repository: https://github.com/dtolnay/ryu
-        - spirv 0.3.0+sdk-1.3.268.0
+        - spirv v0.3.0+sdk-1.3.268.0
             Repository: https://github.com/gfx-rs/rspirv
-        - sync_wrapper 1.0.2
+        - sync_wrapper v1.0.2
             Repository: https://github.com/Actyx/sync_wrapper
 
     --------------------------------------------------------------------------------
@@ -1452,7 +2105,7 @@ limitations under the License.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - arrayref 0.3.9
+        - arrayref v0.3.9
             Repository: https://github.com/droundy/arrayref
 
     --------------------------------------------------------------------------------
@@ -1494,7 +2147,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - encoding_rs 0.8.44
+        - encoding_rs v0.8.44
             Repository: https://github.com/hsivonen/encoding_rs
 
     --------------------------------------------------------------------------------
@@ -1564,13 +2217,13 @@ pub(crate) static GB18030_2022_OVERRIDE_BYTES: [[u8; 2]; 18] = [
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - tiny-skia-path 0.11.4
+        - tiny-skia-path v0.11.4
             Repository: https://github.com/RazrFalcon/tiny-skia/tree/master/path
-        - tiny-skia-path 0.12.0
+        - tiny-skia-path v0.12.0
             Repository: https://github.com/linebender/tiny-skia/tree/master/path
-        - tiny-skia 0.11.4
+        - tiny-skia v0.11.4
             Repository: https://github.com/RazrFalcon/tiny-skia
-        - tiny-skia 0.12.0
+        - tiny-skia v0.12.0
             Repository: https://github.com/linebender/tiny-skia
 
     --------------------------------------------------------------------------------
@@ -1616,7 +2269,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - subtle 2.6.1
+        - subtle v2.6.1
             Repository: https://github.com/dalek-cryptography/subtle
 
     --------------------------------------------------------------------------------
@@ -1661,7 +2314,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - aws-lc-sys 0.47.0
+        - aws-lc-sys v0.47.0
             Repository: https://github.com/aws/aws-lc-rs
 
     --------------------------------------------------------------------------------
@@ -1688,7 +2341,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - encoding_rs 0.8.44
+        - encoding_rs v0.8.44
             Repository: https://github.com/hsivonen/encoding_rs
 
     --------------------------------------------------------------------------------
@@ -1730,7 +2383,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - error-code 3.4.0
+        - error-code v3.4.0
             Repository: https://github.com/DoumanAsh/error-code
 
     --------------------------------------------------------------------------------
@@ -1769,7 +2422,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - clipboard-win 5.4.1
+        - clipboard-win v5.4.1
             Repository: https://github.com/DoumanAsh/clipboard-win
 
     --------------------------------------------------------------------------------
@@ -1792,9 +2445,9 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - hexf-parse 0.2.1
+        - hexf-parse v0.2.1
             Repository: https://github.com/lifthrasiir/hexf
-        - tiny-keccak 2.0.2
+        - tiny-keccak v2.0.2
             Repository: https://crates.io/crates/tiny-keccak
 
     --------------------------------------------------------------------------------
@@ -1931,7 +2584,7 @@ express Statement of Purpose.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - webpki-root-certs 1.0.12
+        - webpki-root-certs v1.0.12
             Repository: https://github.com/rustls/webpki-roots
 
     --------------------------------------------------------------------------------
@@ -2008,7 +2661,7 @@ insights.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - rpgn 0.8.1
+        - rpgn v0.8.1
             Repository: https://github.com/tigerros/rpgn
 
     --------------------------------------------------------------------------------
@@ -2256,9 +2909,9 @@ The GNU General Public License does not permit incorporating your program into p
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - pgn-reader 0.26.0
+        - pgn-reader v0.26.0
             Repository: https://github.com/niklasf/rust-pgn-reader.git
-        - shakmaty 0.27.3
+        - shakmaty v0.27.3
             Repository: https://github.com/niklasf/shakmaty
 
     --------------------------------------------------------------------------------
@@ -2948,7 +3601,7 @@ Public License instead of this License.  But first, please read
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - CheckPatt 0.1.0
+        - CheckPatt v0.1.0
             Repository: https://crates.io/crates/CheckPatt
 
     --------------------------------------------------------------------------------
@@ -3638,11 +4291,11 @@ Public License instead of this License.  But first, please read
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - pgn-reader 0.29.2
+        - pgn-reader v0.29.2
             Repository: https://github.com/niklasf/shakmaty
-        - shakmaty-syzygy 0.28.1
+        - shakmaty-syzygy v0.28.1
             Repository: https://github.com/niklasf/shakmaty
-        - shakmaty 0.30.3
+        - shakmaty v0.30.3
             Repository: https://github.com/niklasf/shakmaty
 
     --------------------------------------------------------------------------------
@@ -3859,9 +4512,9 @@ The GNU General Public License does not permit incorporating your program into p
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - shakmaty-uci 0.2.0
+        - shakmaty-uci v0.2.0
             Repository: https://gitlab.com/Arcaik/shakmaty-uci
-        - shakmaty-uci 0.2.0
+        - shakmaty-uci v0.2.0
             Repository: https://gitlab.com/Arcaik/shakmaty-uci
 
     --------------------------------------------------------------------------------
@@ -4109,7 +4762,7 @@ The GNU General Public License does not permit incorporating your program into p
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - untrusted 0.9.0
+        - untrusted v0.9.0
             Repository: https://github.com/briansmith/untrusted
 
     --------------------------------------------------------------------------------
@@ -4138,7 +4791,7 @@ The GNU General Public License does not permit incorporating your program into p
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - libloading 0.8.9
+        - libloading v0.8.9
             Repository: https://github.com/nagisa/rust_libloading/
 
     --------------------------------------------------------------------------------
@@ -4166,7 +4819,7 @@ THIS SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - rustls-webpki 0.103.17
+        - rustls-webpki v0.103.17
             Repository: https://github.com/rustls/webpki
 
     --------------------------------------------------------------------------------
@@ -4201,9 +4854,9 @@ third-party/chromium/LICENSE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - aws-lc-rs 1.19.0
+        - aws-lc-rs v1.19.0
             Repository: https://github.com/aws/aws-lc-rs
-        - aws-lc-sys 0.47.0
+        - aws-lc-sys v0.47.0
             Repository: https://github.com/aws/aws-lc-rs
 
     --------------------------------------------------------------------------------
@@ -4226,7 +4879,7 @@ THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH RE
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - rustybuzz 0.20.1
+        - rustybuzz v0.20.1
             Repository: https://github.com/harfbuzz/rustybuzz
 
     --------------------------------------------------------------------------------
@@ -4263,7 +4916,7 @@ THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH RE
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - uds_windows 1.2.1
+        - uds_windows v1.2.1
             Repository: https://github.com/haraldh/rust_uds_windows
 
     --------------------------------------------------------------------------------
@@ -4300,7 +4953,7 @@ THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH RE
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - harfrust 0.3.2
+        - harfrust v0.3.2
             Repository: https://github.com/harfbuzz/harfrust
 
     --------------------------------------------------------------------------------
@@ -4337,7 +4990,7 @@ THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH RE
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - cfg_aliases 0.2.2
+        - cfg_aliases v0.2.2
             Repository: https://github.com/katharostech/cfg_aliases
 
     --------------------------------------------------------------------------------
@@ -4379,7 +5032,7 @@ The `cfg_aliases!` macro uses a lot of the code from [`tectonic_cfg_support::tar
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - dotenvy 0.15.7
+        - dotenvy v0.15.7
             Repository: https://github.com/allan2/dotenvy
 
     --------------------------------------------------------------------------------
@@ -4415,7 +5068,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - wasmtimer 0.4.3
+        - wasmtimer v0.4.3
             Repository: https://github.com/whizsid/wasmtimer-rs
 
     --------------------------------------------------------------------------------
@@ -4458,9 +5111,9 @@ pub mod tokio_util;
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - atomic-waker 1.1.2
+        - atomic-waker v1.1.2
             Repository: https://github.com/smol-rs/atomic-waker
-        - futures-lite 2.6.1
+        - futures-lite v2.6.1
             Repository: https://github.com/smol-rs/futures-lite
 
     --------------------------------------------------------------------------------
@@ -4521,13 +5174,13 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - sqlx-core 0.9.1
+        - sqlx-core v0.9.1
             Repository: https://github.com/launchbadge/sqlx
-        - sqlx-macros-core 0.9.1
+        - sqlx-macros-core v0.9.1
             Repository: https://github.com/launchbadge/sqlx
-        - sqlx-macros 0.9.1
+        - sqlx-macros v0.9.1
             Repository: https://github.com/launchbadge/sqlx
-        - sqlx 0.9.1
+        - sqlx v0.9.1
             Repository: https://github.com/launchbadge/sqlx
 
     --------------------------------------------------------------------------------
@@ -4569,7 +5222,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - metal 0.32.0
+        - metal v0.32.0
             Repository: https://github.com/gfx-rs/metal-rs
 
     --------------------------------------------------------------------------------
@@ -4610,19 +5263,19 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - core-foundation-sys 0.8.7
+        - core-foundation-sys v0.8.7
             Repository: https://github.com/servo/core-foundation-rs
-        - core-foundation 0.10.1
+        - core-foundation v0.10.1
             Repository: https://github.com/servo/core-foundation-rs
-        - core-foundation 0.9.4
+        - core-foundation v0.9.4
             Repository: https://github.com/servo/core-foundation-rs
-        - core-graphics-types 0.1.3
+        - core-graphics-types v0.1.3
             Repository: https://github.com/servo/core-foundation-rs
-        - core-graphics-types 0.2.0
+        - core-graphics-types v0.2.0
             Repository: https://github.com/servo/core-foundation-rs
-        - core-graphics 0.23.2
+        - core-graphics v0.23.2
             Repository: https://github.com/servo/core-foundation-rs
-        - euclid 0.22.14
+        - euclid v0.22.14
             Repository: https://github.com/servo/euclid
 
     --------------------------------------------------------------------------------
@@ -4663,7 +5316,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - hex 0.4.3
+        - hex v0.4.3
             Repository: https://github.com/KokaKiwi/rust-hex
 
     --------------------------------------------------------------------------------
@@ -4699,7 +5352,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - form_urlencoded 1.2.3
+        - form_urlencoded v1.2.3
             Repository: https://github.com/servo/rust-url
 
     --------------------------------------------------------------------------------
@@ -4740,13 +5393,13 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - data-url 0.3.2
+        - data-url v0.3.2
             Repository: https://github.com/servo/rust-url
-        - idna 1.1.0
+        - idna v1.1.0
             Repository: https://github.com/servo/rust-url/
-        - percent-encoding 2.3.2
+        - percent-encoding v2.3.2
             Repository: https://github.com/servo/rust-url/
-        - url 2.5.9
+        - url v2.5.9
             Repository: https://github.com/servo/rust-url
 
     --------------------------------------------------------------------------------
@@ -4787,37 +5440,37 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - cc 1.6.0
+        - cc v1.6.0
             Repository: https://github.com/rust-lang/cc-rs
-        - cfg-if 1.0.5
+        - cfg-if v1.0.5
             Repository: https://github.com/rust-lang/cfg-if
-        - cmake 0.1.58
+        - cmake v0.1.58
             Repository: https://github.com/rust-lang/cmake-rs
-        - find-msvc-tools 0.1.14
+        - find-msvc-tools v0.1.14
             Repository: https://github.com/rust-lang/cc-rs
-        - jobserver 0.1.35
+        - jobserver v0.1.35
             Repository: https://github.com/rust-lang/jobserver-rs
-        - js-sys 0.3.106
+        - js-sys v0.3.106
             Repository: https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys
-        - openssl-probe 0.2.2
+        - openssl-probe v0.2.2
             Repository: https://github.com/rustls/openssl-probe
-        - pkg-config 0.3.34
+        - pkg-config v0.3.34
             Repository: https://github.com/rust-lang/pkg-config-rs
-        - scoped-tls 1.0.1
+        - scoped-tls v1.0.1
             Repository: https://github.com/alexcrichton/scoped-tls
-        - socket2 0.6.5
+        - socket2 v0.6.5
             Repository: https://github.com/rust-lang/socket2
-        - wasm-bindgen-futures 0.4.79
+        - wasm-bindgen-futures v0.4.79
             Repository: https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/futures
-        - wasm-bindgen-macro-support 0.2.129
+        - wasm-bindgen-macro-support v0.2.129
             Repository: https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support
-        - wasm-bindgen-macro 0.2.129
+        - wasm-bindgen-macro v0.2.129
             Repository: https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro
-        - wasm-bindgen-shared 0.2.129
+        - wasm-bindgen-shared v0.2.129
             Repository: https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared
-        - wasm-bindgen 0.2.129
+        - wasm-bindgen v0.2.129
             Repository: https://github.com/wasm-bindgen/wasm-bindgen
-        - web-sys 0.3.106
+        - web-sys v0.3.106
             Repository: https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys
 
     --------------------------------------------------------------------------------
@@ -4858,7 +5511,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - mio 1.2.5
+        - mio v1.2.5
             Repository: https://github.com/tokio-rs/mio
 
     --------------------------------------------------------------------------------
@@ -4893,7 +5546,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - errno 0.3.14
+        - errno v0.3.14
             Repository: https://github.com/lambda-fairy/rust-errno
 
     --------------------------------------------------------------------------------
@@ -4934,7 +5587,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - mime 0.3.18
+        - mime v0.3.18
             Repository: https://github.com/hyperium/mime
 
     --------------------------------------------------------------------------------
@@ -4970,13 +5623,13 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - bitflags 1.3.2
+        - bitflags v1.3.2
             Repository: https://github.com/bitflags/bitflags
-        - bitflags 2.13.2
+        - bitflags v2.13.2
             Repository: https://github.com/bitflags/bitflags
-        - log 0.4.34
+        - log v0.4.34
             Repository: https://github.com/rust-lang/log
-        - num-traits 0.2.19
+        - num-traits v0.2.19
             Repository: https://github.com/rust-num/num-traits
 
     --------------------------------------------------------------------------------
@@ -5017,7 +5670,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - uuid 1.27.0
+        - uuid v1.27.0
             Repository: https://github.com/uuid-rs/uuid
 
     --------------------------------------------------------------------------------
@@ -5059,7 +5712,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - nom 8.0.0
+        - nom v8.0.0
             Repository: https://github.com/rust-bakery/nom
 
     --------------------------------------------------------------------------------
@@ -5095,7 +5748,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - float-cmp 0.9.0
+        - float-cmp v0.9.0
             Repository: https://github.com/mikedilger/float-cmp
 
     --------------------------------------------------------------------------------
@@ -5130,7 +5783,7 @@ IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - flate2 1.1.10
+        - flate2 v1.1.10
             Repository: https://github.com/rust-lang/flate2-rs
 
     --------------------------------------------------------------------------------
@@ -5171,7 +5824,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - hyper 1.13.0
+        - hyper v1.13.0
             Repository: https://github.com/hyperium/hyper
 
     --------------------------------------------------------------------------------
@@ -5206,11 +5859,11 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - either 1.19.0
+        - either v1.19.0
             Repository: https://github.com/rayon-rs/either
-        - serde_with 3.25.0
+        - serde_with v3.25.0
             Repository: https://github.com/jonasbb/serde_with/
-        - serde_with_macros 3.25.0
+        - serde_with_macros v3.25.0
             Repository: https://github.com/jonasbb/serde_with/
 
     --------------------------------------------------------------------------------
@@ -5251,25 +5904,25 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - wayland-backend 0.3.17
+        - wayland-backend v0.3.17
             Repository: https://github.com/smithay/wayland-rs
-        - wayland-client 0.31.15
+        - wayland-client v0.31.15
             Repository: https://github.com/smithay/wayland-rs
-        - wayland-cursor 0.31.14
+        - wayland-cursor v0.31.14
             Repository: https://github.com/smithay/wayland-rs
-        - wayland-protocols-experimental 20250721.0.1
+        - wayland-protocols-experimental v20250721.0.1
             Repository: https://github.com/smithay/wayland-rs
-        - wayland-protocols-misc 0.3.12
+        - wayland-protocols-misc v0.3.12
             Repository: https://github.com/smithay/wayland-rs
-        - wayland-protocols-plasma 0.3.12
+        - wayland-protocols-plasma v0.3.12
             Repository: https://github.com/smithay/wayland-rs
-        - wayland-protocols-wlr 0.3.12
+        - wayland-protocols-wlr v0.3.12
             Repository: https://github.com/smithay/wayland-rs
-        - wayland-protocols 0.32.13
+        - wayland-protocols v0.32.13
             Repository: https://github.com/smithay/wayland-rs
-        - wayland-scanner 0.31.11
+        - wayland-scanner v0.31.11
             Repository: https://github.com/smithay/wayland-rs
-        - wayland-sys 0.31.11
+        - wayland-sys v0.31.11
             Repository: https://github.com/smithay/wayland-rs
 
     --------------------------------------------------------------------------------
@@ -5304,7 +5957,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - winreg 0.56.0
+        - winreg v0.56.0
             Repository: https://github.com/gentoo90/winreg-rs
 
     --------------------------------------------------------------------------------
@@ -5339,7 +5992,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - ordered-float 5.5.0
+        - ordered-float v5.5.0
             Repository: https://github.com/reem/rust-ordered-float
 
     --------------------------------------------------------------------------------
@@ -5380,7 +6033,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - tempfile 3.27.0
+        - tempfile v3.27.0
             Repository: https://github.com/Stebalien/tempfile
 
     --------------------------------------------------------------------------------
@@ -5421,15 +6074,15 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - heck 0.5.0
+        - heck v0.5.0
             Repository: https://github.com/withoutboats/heck
-        - unicode-bidi 0.3.18
+        - unicode-bidi v0.3.18
             Repository: https://github.com/servo/unicode-bidi
-        - unicode-properties 0.1.5
+        - unicode-properties v0.1.5
             Repository: https://github.com/unicode-rs/unicode-properties
-        - unicode-segmentation 1.13.3
+        - unicode-segmentation v1.13.3
             Repository: https://github.com/unicode-rs/unicode-segmentation
-        - unicode-width 0.2.2
+        - unicode-width v0.2.2
             Repository: https://github.com/unicode-rs/unicode-width
 
     --------------------------------------------------------------------------------
@@ -5470,7 +6123,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - quick-error 2.0.1
+        - quick-error v2.0.1
             Repository: http://github.com/tailhook/quick-error
 
     --------------------------------------------------------------------------------
@@ -5505,9 +6158,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - jni-sys 0.3.1
+        - jni-sys v0.3.1
             Repository: https://github.com/jni-rs/jni-sys
-        - jni-sys 0.4.1
+        - jni-sys v0.4.1
             Repository: https://github.com/jni-rs/jni-sys
 
     --------------------------------------------------------------------------------
@@ -5542,7 +6195,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - dlib 0.5.3
+        - dlib v0.5.3
             Repository: https://github.com/elinorbgr/dlib
 
     --------------------------------------------------------------------------------
@@ -5576,9 +6229,9 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - png 0.17.16
+        - png v0.17.16
             Repository: https://github.com/image-rs/image-png
-        - png 0.18.1
+        - png v0.18.1
             Repository: https://github.com/image-rs/image-png
 
     --------------------------------------------------------------------------------
@@ -5619,7 +6272,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - schannel 0.1.30
+        - schannel v0.1.30
             Repository: https://github.com/steffengy/schannel-rs
 
     --------------------------------------------------------------------------------
@@ -5642,7 +6295,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - httparse 1.10.1
+        - httparse v1.10.1
             Repository: https://github.com/seanmonstar/httparse
 
     --------------------------------------------------------------------------------
@@ -5678,7 +6331,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - ash 0.38.0+1.3.281
+        - ash v0.38.0+1.3.281
             Repository: https://github.com/ash-rs/ash
 
     --------------------------------------------------------------------------------
@@ -5719,23 +6372,23 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - futures-channel 0.3.34
+        - futures-channel v0.3.34
             Repository: https://github.com/rust-lang/futures-rs
-        - futures-core 0.3.34
+        - futures-core v0.3.34
             Repository: https://github.com/rust-lang/futures-rs
-        - futures-executor 0.3.34
+        - futures-executor v0.3.34
             Repository: https://github.com/rust-lang/futures-rs
-        - futures-io 0.3.34
+        - futures-io v0.3.34
             Repository: https://github.com/rust-lang/futures-rs
-        - futures-macro 0.3.34
+        - futures-macro v0.3.34
             Repository: https://github.com/rust-lang/futures-rs
-        - futures-sink 0.3.34
+        - futures-sink v0.3.34
             Repository: https://github.com/rust-lang/futures-rs
-        - futures-task 0.3.34
+        - futures-task v0.3.34
             Repository: https://github.com/rust-lang/futures-rs
-        - futures-util 0.3.34
+        - futures-util v0.3.34
             Repository: https://github.com/rust-lang/futures-rs
-        - futures 0.3.34
+        - futures v0.3.34
             Repository: https://github.com/rust-lang/futures-rs
 
     --------------------------------------------------------------------------------
@@ -5777,17 +6430,17 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - const-random-macro 0.1.18
+        - const-random-macro v0.1.18
             Repository: https://github.com/tkaitchuck/constrandom
-        - const-random 0.1.20
+        - const-random v0.1.20
             Repository: https://github.com/tkaitchuck/constrandom
-        - hashbrown 0.14.5
+        - hashbrown v0.14.5
             Repository: https://github.com/rust-lang/hashbrown
-        - hashbrown 0.15.5
+        - hashbrown v0.15.5
             Repository: https://github.com/rust-lang/hashbrown
-        - hashbrown 0.16.1
+        - hashbrown v0.16.1
             Repository: https://github.com/rust-lang/hashbrown
-        - hashbrown 0.17.1
+        - hashbrown v0.17.1
             Repository: https://github.com/rust-lang/hashbrown
 
     --------------------------------------------------------------------------------
@@ -5828,7 +6481,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - serde_urlencoded 0.7.1
+        - serde_urlencoded v0.7.1
             Repository: https://github.com/nox/serde_urlencoded
 
     --------------------------------------------------------------------------------
@@ -5869,7 +6522,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - utf8parse 0.2.2
+        - utf8parse v0.2.2
             Repository: https://github.com/alacritty/vte
 
     --------------------------------------------------------------------------------
@@ -5910,11 +6563,11 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - hyper-rustls 0.27.10
+        - hyper-rustls v0.27.10
             Repository: https://github.com/rustls/hyper-rustls
-        - rustls-native-certs 0.8.5
+        - rustls-native-certs v0.8.5
             Repository: https://github.com/rustls/rustls-native-certs
-        - rustls 0.23.46
+        - rustls v0.23.46
             Repository: https://github.com/rustls/rustls
 
     --------------------------------------------------------------------------------
@@ -5955,13 +6608,13 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - lock_api 0.4.14
+        - lock_api v0.4.14
             Repository: https://github.com/Amanieu/parking_lot
-        - parking_lot 0.12.5
+        - parking_lot v0.12.5
             Repository: https://github.com/Amanieu/parking_lot
-        - parking_lot_core 0.9.12
+        - parking_lot_core v0.9.12
             Repository: https://github.com/Amanieu/parking_lot
-        - rustc_version 0.4.1
+        - rustc_version v0.4.1
             Repository: https://github.com/djc/rustc-version-rs
 
     --------------------------------------------------------------------------------
@@ -6002,7 +6655,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - indexmap 2.14.2
+        - indexmap v2.14.2
             Repository: https://github.com/indexmap-rs/indexmap
 
     --------------------------------------------------------------------------------
@@ -6043,7 +6696,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - equivalent 1.0.2
+        - equivalent v1.0.2
             Repository: https://github.com/indexmap-rs/equivalent
 
     --------------------------------------------------------------------------------
@@ -6084,7 +6737,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - scopeguard 1.2.0
+        - scopeguard v1.2.0
             Repository: https://github.com/bluss/scopeguard
 
     --------------------------------------------------------------------------------
@@ -6125,7 +6778,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - reqwest 0.13.5
+        - reqwest v0.13.5
             Repository: https://github.com/seanmonstar/reqwest
 
     --------------------------------------------------------------------------------
@@ -6161,7 +6814,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - sha2 0.11.2
+        - sha2 v0.11.2
             Repository: https://github.com/RustCrypto/hashes
 
     --------------------------------------------------------------------------------
@@ -6205,7 +6858,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - fnv 1.0.7
+        - fnv v1.0.7
             Repository: https://github.com/servo/rust-fnv
 
     --------------------------------------------------------------------------------
@@ -6246,7 +6899,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - circular 0.3.0
+        - circular v0.3.0
             Repository: https://github.com/sozu-proxy/circular
 
     --------------------------------------------------------------------------------
@@ -6282,7 +6935,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - memoffset 0.9.1
+        - memoffset v0.9.1
             Repository: https://github.com/Gilnaa/memoffset
 
     --------------------------------------------------------------------------------
@@ -6316,7 +6969,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - enumflags2_derive 0.7.12
+        - enumflags2_derive v0.7.12
             Repository: https://github.com/meithecatte/enumflags2
 
     --------------------------------------------------------------------------------
@@ -6357,7 +7010,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - plain 0.2.3
+        - plain v0.2.3
             Repository: https://github.com/randomites/plain
 
     --------------------------------------------------------------------------------
@@ -6398,7 +7051,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - ron 0.12.2
+        - ron v0.12.2
             Repository: https://github.com/ron-rs/ron
 
     --------------------------------------------------------------------------------
@@ -6439,11 +7092,11 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - redox_syscall 0.4.1
+        - redox_syscall v0.4.1
             Repository: https://gitlab.redox-os.org/redox-os/syscall
-        - redox_syscall 0.5.18
+        - redox_syscall v0.5.18
             Repository: https://gitlab.redox-os.org/redox-os/syscall
-        - redox_syscall 0.9.4
+        - redox_syscall v0.9.4
             Repository: https://gitlab.redox-os.org/redox-os/kernel
 
     --------------------------------------------------------------------------------
@@ -6481,7 +7134,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - stable_deref_trait 1.2.1
+        - stable_deref_trait v1.2.1
             Repository: https://github.com/storyyeller/stable_deref_trait
 
     --------------------------------------------------------------------------------
@@ -6521,11 +7174,11 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - foreign-types-macros 0.2.4
+        - foreign-types-macros v0.2.4
             Repository: https://github.com/sfackler/foreign-types
-        - foreign-types-shared 0.3.1
+        - foreign-types-shared v0.3.1
             Repository: https://github.com/sfackler/foreign-types
-        - foreign-types 0.5.0
+        - foreign-types v0.5.0
             Repository: https://github.com/sfackler/foreign-types
 
     --------------------------------------------------------------------------------
@@ -6560,7 +7213,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - h2 0.4.21
+        - h2 v0.4.21
             Repository: https://github.com/hyperium/h2
 
     --------------------------------------------------------------------------------
@@ -6601,7 +7254,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - http 1.5.0
+        - http v1.5.0
             Repository: https://github.com/hyperium/http
 
     --------------------------------------------------------------------------------
@@ -6642,7 +7295,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - tokio-rustls 0.26.6
+        - tokio-rustls v0.26.6
             Repository: https://github.com/rustls/tokio-rustls
 
     --------------------------------------------------------------------------------
@@ -6683,7 +7336,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - signal-hook-registry 1.4.8
+        - signal-hook-registry v1.4.8
             Repository: https://github.com/vorner/signal-hook
 
     --------------------------------------------------------------------------------
@@ -6724,7 +7377,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - core_detect 1.0.0
+        - core_detect v1.0.0
             Repository: https://github.com/thomcc/core_detect
 
     --------------------------------------------------------------------------------
@@ -6765,7 +7418,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - enumflags2 0.7.12
+        - enumflags2 v0.7.12
             Repository: https://github.com/meithecatte/enumflags2
 
     --------------------------------------------------------------------------------
@@ -6806,9 +7459,9 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - btoi 0.4.3
+        - btoi v0.4.3
             Repository: https://github.com/niklasf/rust-btoi
-        - btoi 0.5.0
+        - btoi v0.5.0
             Repository: https://github.com/niklasf/rust-btoi
 
     --------------------------------------------------------------------------------
@@ -6849,7 +7502,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - digest 0.11.3
+        - digest v0.11.3
             Repository: https://github.com/RustCrypto/traits
 
     --------------------------------------------------------------------------------
@@ -6891,7 +7544,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - bytes 1.12.1
+        - bytes v1.12.1
             Repository: https://github.com/tokio-rs/bytes
 
     --------------------------------------------------------------------------------
@@ -6932,7 +7585,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - autocfg 1.5.1
+        - autocfg v1.5.1
             Repository: https://github.com/cuviper/autocfg
 
     --------------------------------------------------------------------------------
@@ -6973,7 +7626,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - smithay-clipboard 0.7.3
+        - smithay-clipboard v0.7.3
             Repository: https://github.com/smithay/smithay-clipboard
 
     --------------------------------------------------------------------------------
@@ -7008,13 +7661,13 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - kurbo 0.10.4
+        - kurbo v0.10.4
             Repository: https://github.com/linebender/kurbo
-        - kurbo 0.11.3
+        - kurbo v0.11.3
             Repository: https://github.com/linebender/kurbo
-        - kurbo 0.13.1
+        - kurbo v0.13.1
             Repository: https://github.com/linebender/kurbo
-        - polycool 0.4.0
+        - polycool v0.4.0
             Repository: https://github.com/linebender/kurbo
 
     --------------------------------------------------------------------------------
@@ -7055,7 +7708,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - smallvec 1.16.2
+        - smallvec v1.16.2
             Repository: https://github.com/servo/rust-smallvec
 
     --------------------------------------------------------------------------------
@@ -7096,7 +7749,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - pin-utils 0.1.1
+        - pin-utils v0.1.1
             Repository: https://github.com/rust-lang/pin-utils
 
     --------------------------------------------------------------------------------
@@ -7137,7 +7790,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - ahash 0.8.12
+        - ahash v0.8.12
             Repository: https://github.com/tkaitchuck/ahash
 
     --------------------------------------------------------------------------------
@@ -7178,9 +7831,9 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - smithay-client-toolkit 0.19.2
+        - smithay-client-toolkit v0.19.2
             Repository: https://github.com/smithay/client-toolkit
-        - smithay-client-toolkit 0.20.0
+        - smithay-client-toolkit v0.20.0
             Repository: https://github.com/smithay/client-toolkit
 
     --------------------------------------------------------------------------------
@@ -7214,9 +7867,9 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - calloop 0.13.0
+        - calloop v0.13.0
             Repository: https://github.com/Smithay/calloop
-        - calloop 0.14.5
+        - calloop v0.14.5
             Repository: https://github.com/Smithay/calloop
 
     --------------------------------------------------------------------------------
@@ -7251,11 +7904,11 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - svgtypes 0.15.3
+        - svgtypes v0.15.3
             Repository: https://github.com/linebender/svgtypes
-        - svgtypes 0.16.2
+        - svgtypes v0.16.2
             Repository: https://github.com/linebender/svgtypes
-        - ttf-parser 0.25.1
+        - ttf-parser v0.25.1
             Repository: https://github.com/harfbuzz/ttf-parser
 
     --------------------------------------------------------------------------------
@@ -7291,7 +7944,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - directories 6.0.0
+        - directories v6.0.0
             Repository: https://github.com/soc/directories-rs
 
     --------------------------------------------------------------------------------
@@ -7326,7 +7979,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - want 0.3.2
+        - want v0.3.2
             Repository: https://github.com/seanmonstar/want
 
     --------------------------------------------------------------------------------
@@ -7362,7 +8015,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - dirs-sys 0.5.0
+        - dirs-sys v0.5.0
             Repository: https://github.com/dirs-dev/dirs-sys-rs
 
     --------------------------------------------------------------------------------
@@ -7397,7 +8050,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - try-lock 0.2.5
+        - try-lock v0.2.5
             Repository: https://github.com/seanmonstar/try-lock
 
     --------------------------------------------------------------------------------
@@ -7434,7 +8087,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - block-buffer 0.12.1
+        - block-buffer v0.12.1
             Repository: https://github.com/RustCrypto/utils
 
     --------------------------------------------------------------------------------
@@ -7475,7 +8128,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - getrandom 0.3.4
+        - getrandom v0.3.4
             Repository: https://github.com/rust-random/getrandom
 
     --------------------------------------------------------------------------------
@@ -7517,7 +8170,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - rand_core 0.10.1
+        - rand_core v0.10.1
             Repository: https://github.com/rust-random/rand_core
 
     --------------------------------------------------------------------------------
@@ -7558,7 +8211,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - zeroize 1.9.2
+        - zeroize v1.9.2
             Repository: https://github.com/RustCrypto/utils
 
     --------------------------------------------------------------------------------
@@ -7599,7 +8252,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - getrandom 0.4.3
+        - getrandom v0.4.3
             Repository: https://github.com/rust-random/getrandom
 
     --------------------------------------------------------------------------------
@@ -7641,7 +8294,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - slab 0.4.12
+        - slab v0.4.12
             Repository: https://github.com/tokio-rs/slab
 
     --------------------------------------------------------------------------------
@@ -7682,11 +8335,11 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - font-types 0.10.1
+        - font-types v0.10.1
             Repository: https://github.com/googlefonts/fontations
-        - read-fonts 0.35.0
+        - read-fonts v0.35.0
             Repository: https://github.com/googlefonts/fontations
-        - skrifa 0.37.0
+        - skrifa v0.37.0
             Repository: https://github.com/googlefonts/fontations
 
     --------------------------------------------------------------------------------
@@ -7727,7 +8380,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - presser 0.3.1
+        - presser v0.3.1
             Repository: https://github.com/EmbarkStudios/presser
 
     --------------------------------------------------------------------------------
@@ -7768,15 +8421,15 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - font-types 0.12.7
+        - font-types v0.12.7
             Repository: https://github.com/googlefonts/fontations
-        - read-fonts 0.41.0
+        - read-fonts v0.41.0
             Repository: https://github.com/googlefonts/fontations
-        - read-fonts 0.46.0
+        - read-fonts v0.46.0
             Repository: https://github.com/googlefonts/fontations
-        - skrifa 0.44.0
+        - skrifa v0.44.0
             Repository: https://github.com/googlefonts/fontations
-        - skrifa 0.49.0
+        - skrifa v0.49.0
             Repository: https://github.com/googlefonts/fontations
 
     --------------------------------------------------------------------------------
@@ -7817,7 +8470,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - futures-intrusive 0.5.0
+        - futures-intrusive v0.5.0
             Repository: https://github.com/Matthias247/futures-intrusive
 
     --------------------------------------------------------------------------------
@@ -7858,7 +8511,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - bumpalo 3.20.3
+        - bumpalo v3.20.3
             Repository: https://github.com/fitzgen/bumpalo
 
     --------------------------------------------------------------------------------
@@ -7899,11 +8552,11 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - tracing-attributes 0.1.31
+        - tracing-attributes v0.1.31
             Repository: https://github.com/tokio-rs/tracing
-        - tracing-core 0.1.36
+        - tracing-core v0.1.36
             Repository: https://github.com/tokio-rs/tracing
-        - tracing 0.1.44
+        - tracing v0.1.44
             Repository: https://github.com/tokio-rs/tracing
 
     --------------------------------------------------------------------------------
@@ -7944,11 +8597,11 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - tower-layer 0.3.3
+        - tower-layer v0.3.3
             Repository: https://github.com/tower-rs/tower
-        - tower-service 0.3.3
+        - tower-service v0.3.3
             Repository: https://github.com/tower-rs/tower
-        - tower 0.5.3
+        - tower v0.5.3
             Repository: https://github.com/tower-rs/tower
 
     --------------------------------------------------------------------------------
@@ -7989,7 +8642,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - pico-args 0.5.0
+        - pico-args v0.5.0
             Repository: https://github.com/RazrFalcon/pico-args
 
     --------------------------------------------------------------------------------
@@ -8025,7 +8678,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - clipboard_x11 0.4.3
+        - clipboard_x11 v0.4.3
             Repository: https://github.com/hecrj/window_clipboard
 
     --------------------------------------------------------------------------------
@@ -8048,7 +8701,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - tower-http 0.6.11
+        - tower-http v0.6.11
             Repository: https://github.com/tower-rs/tower-http
 
     --------------------------------------------------------------------------------
@@ -8089,9 +8742,9 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - http-body-util 0.1.5
+        - http-body-util v0.1.5
             Repository: https://github.com/hyperium/http-body
-        - http-body 1.1.0
+        - http-body v1.1.0
             Repository: https://github.com/hyperium/http-body
 
     --------------------------------------------------------------------------------
@@ -8132,7 +8785,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - chacha20 0.10.2
+        - chacha20 v0.10.2
             Repository: https://github.com/RustCrypto/stream-ciphers
 
     --------------------------------------------------------------------------------
@@ -8173,9 +8826,9 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - iana-time-zone-haiku 0.1.2
+        - iana-time-zone-haiku v0.1.2
             Repository: https://github.com/strawlab/iana-time-zone
-        - iana-time-zone 0.1.65
+        - iana-time-zone v0.1.65
             Repository: https://github.com/strawlab/iana-time-zone
 
     --------------------------------------------------------------------------------
@@ -8216,7 +8869,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - downcast-rs 1.2.1
+        - downcast-rs v1.2.1
             Repository: https://github.com/marcianx/downcast-rs
 
     --------------------------------------------------------------------------------
@@ -8257,7 +8910,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - swash 0.2.10
+        - swash v0.2.10
             Repository: https://github.com/dfrg/swash
 
     --------------------------------------------------------------------------------
@@ -8297,7 +8950,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - zeno 0.3.3
+        - zeno v0.3.3
             Repository: https://github.com/dfrg/zeno
 
     --------------------------------------------------------------------------------
@@ -8337,7 +8990,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - yazi 0.2.1
+        - yazi v0.2.1
             Repository: https://github.com/dfrg/yazi
 
     --------------------------------------------------------------------------------
@@ -8372,7 +9025,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - document-features 0.2.12
+        - document-features v0.2.12
             Repository: https://github.com/slint-ui/document-features
 
     --------------------------------------------------------------------------------
@@ -8407,7 +9060,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - litrs 1.0.0
+        - litrs v1.0.0
             Repository: https://github.com/LukasKalbertodt/litrs
 
     --------------------------------------------------------------------------------
@@ -8448,7 +9101,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - memmap2 0.9.11
+        - memmap2 v0.9.11
             Repository: https://github.com/RazrFalcon/memmap2-rs
 
     --------------------------------------------------------------------------------
@@ -8490,9 +9143,9 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - const-oid 0.10.3
+        - const-oid v0.10.3
             Repository: https://github.com/RustCrypto/formats
-        - cpufeatures 0.3.1
+        - cpufeatures v0.3.1
             Repository: https://github.com/RustCrypto/utils
 
     --------------------------------------------------------------------------------
@@ -8533,7 +9186,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - gpu-allocator 0.27.0
+        - gpu-allocator v0.27.0
             Repository: https://github.com/Traverse-Research/gpu-allocator
 
     --------------------------------------------------------------------------------
@@ -8555,7 +9208,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - crypto-common 0.2.2
+        - crypto-common v0.2.2
             Repository: https://github.com/RustCrypto/traits
 
     --------------------------------------------------------------------------------
@@ -8596,7 +9249,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - renderdoc-sys 1.1.0
+        - renderdoc-sys v1.1.0
             Repository: https://github.com/ebkalderon/renderdoc-rs
 
     --------------------------------------------------------------------------------
@@ -8637,7 +9290,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - deranged 0.3.11
+        - deranged v0.3.11
             Repository: https://github.com/jhpratt/deranged
 
     --------------------------------------------------------------------------------
@@ -8672,7 +9325,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - strict-num 0.1.1
+        - strict-num v0.1.1
             Repository: https://github.com/RazrFalcon/strict-num
 
     --------------------------------------------------------------------------------
@@ -8707,7 +9360,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - xkeysym 0.2.1
+        - xkeysym v0.2.1
             Repository: https://github.com/notgull/xkeysym
 
     --------------------------------------------------------------------------------
@@ -8742,7 +9395,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - hybrid-array 0.4.15
+        - hybrid-array v0.4.15
             Repository: https://github.com/RustCrypto/hybrid-array
 
     --------------------------------------------------------------------------------
@@ -8783,7 +9436,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - rustls-pki-types 1.16.0
+        - rustls-pki-types v1.16.0
             Repository: https://github.com/rustls/pki-types
 
     --------------------------------------------------------------------------------
@@ -8824,9 +9477,9 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - calloop-wayland-source 0.3.0
+        - calloop-wayland-source v0.3.0
             Repository: https://github.com/smithay/calloop-wayland-source
-        - calloop-wayland-source 0.4.1
+        - calloop-wayland-source v0.4.1
             Repository: https://github.com/smithay/calloop-wayland-source
 
     --------------------------------------------------------------------------------
@@ -8860,9 +9513,9 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - cursor-icon 1.2.0
+        - cursor-icon v1.2.0
             Repository: https://github.com/rust-windowing/cursor-icon
-        - wayland-csd-frame 0.3.0
+        - wayland-csd-frame v0.3.0
             Repository: https://github.com/rust-windowing/wayland-csd-frame
 
     --------------------------------------------------------------------------------
@@ -8897,9 +9550,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - bit-set 0.8.0
+        - bit-set v0.8.0
             Repository: https://github.com/contain-rs/bit-set
-        - bit-vec 0.8.0
+        - bit-vec v0.8.0
             Repository: https://github.com/contain-rs/bit-vec
 
     --------------------------------------------------------------------------------
@@ -8940,7 +9593,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - hyper-util 0.1.21
+        - hyper-util v0.1.21
             Repository: https://github.com/hyperium/hyper-util
 
     --------------------------------------------------------------------------------
@@ -8975,9 +9628,9 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - system-configuration-sys 0.6.0
+        - system-configuration-sys v0.6.0
             Repository: https://github.com/mullvad/system-configuration-rs
-        - system-configuration 0.7.0
+        - system-configuration v0.7.0
             Repository: https://github.com/mullvad/system-configuration-rs
 
     --------------------------------------------------------------------------------
@@ -9018,15 +9671,15 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - zbus 5.19.0
+        - zbus v5.19.0
             Repository: https://github.com/z-galaxy/zbus/
-        - zbus_macros 5.19.0
+        - zbus_macros v5.19.0
             Repository: https://github.com/z-galaxy/zbus/
-        - zbus_names 4.3.4
+        - zbus_names v4.3.4
             Repository: https://github.com/z-galaxy/zbus/
-        - zvariant 5.15.0
+        - zvariant v5.15.0
             Repository: https://github.com/z-galaxy/zbus/
-        - zvariant_derive 5.15.0
+        - zvariant_derive v5.15.0
             Repository: https://github.com/z-galaxy/zbus/
 
     --------------------------------------------------------------------------------
@@ -9067,7 +9720,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - zcheapstr 1.1.0
+        - zcheapstr v1.1.0
             Repository: https://github.com/z-galaxy/zcheapstr/
 
     --------------------------------------------------------------------------------
@@ -9108,41 +9761,41 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - anstream 1.0.0
+        - anstream v1.0.0
             Repository: https://github.com/rust-cli/anstyle.git
-        - anstyle-parse 1.0.0
+        - anstyle-parse v1.0.0
             Repository: https://github.com/rust-cli/anstyle.git
-        - anstyle-query 1.1.5
+        - anstyle-query v1.1.5
             Repository: https://github.com/rust-cli/anstyle.git
-        - anstyle-wincon 3.0.11
+        - anstyle-wincon v3.0.11
             Repository: https://github.com/rust-cli/anstyle.git
-        - anstyle 1.0.14
+        - anstyle v1.0.14
             Repository: https://github.com/rust-cli/anstyle.git
-        - clap 4.6.10
+        - clap v4.6.10
             Repository: https://github.com/clap-rs/clap
-        - clap_builder 4.6.10
+        - clap_builder v4.6.10
             Repository: https://github.com/clap-rs/clap
-        - clap_lex 1.1.2
+        - clap_lex v1.1.2
             Repository: https://github.com/clap-rs/clap
-        - colorchoice 1.0.5
+        - colorchoice v1.0.5
             Repository: https://github.com/rust-cli/anstyle.git
-        - config 0.15.27
+        - config v0.15.27
             Repository: https://github.com/rust-cli/config-rs
-        - is_terminal_polyfill 1.70.2
+        - is_terminal_polyfill v1.70.2
             Repository: https://github.com/polyfill-rs/is_terminal_polyfill
-        - once_cell_polyfill 1.70.2
+        - once_cell_polyfill v1.70.2
             Repository: https://github.com/polyfill-rs/once_cell_polyfill
-        - serde_spanned 1.1.2
+        - serde_spanned v1.1.2
             Repository: https://github.com/toml-rs/toml
-        - toml 1.1.8+spec-1.1.0
+        - toml v1.1.8+spec-1.1.0
             Repository: https://github.com/toml-rs/toml
-        - toml_datetime 1.1.2+spec-1.1.0
+        - toml_datetime v1.1.2+spec-1.1.0
             Repository: https://github.com/toml-rs/toml
-        - toml_edit 0.25.15+spec-1.1.0
+        - toml_edit v0.25.15+spec-1.1.0
             Repository: https://github.com/toml-rs/toml
-        - toml_parser 1.1.5+spec-1.1.0
+        - toml_parser v1.1.5+spec-1.1.0
             Repository: https://github.com/toml-rs/toml
-        - toml_writer 1.1.3+spec-1.1.0
+        - toml_writer v1.1.3+spec-1.1.0
             Repository: https://github.com/toml-rs/toml
 
     --------------------------------------------------------------------------------
@@ -9177,7 +9830,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - libc 0.2.190
+        - libc v0.2.190
             Repository: https://github.com/rust-lang/libc
 
     --------------------------------------------------------------------------------
@@ -9218,7 +9871,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - idna_adapter 1.2.2
+        - idna_adapter v1.2.2
             Repository: https://github.com/hsivonen/idna_adapter
 
     --------------------------------------------------------------------------------
@@ -9259,7 +9912,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - arrayvec 0.7.8
+        - arrayvec v0.7.8
             Repository: https://github.com/bluss/arrayvec
 
     --------------------------------------------------------------------------------
@@ -9300,7 +9953,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - synstructure 0.14.0
+        - synstructure v0.14.0
             Repository: https://github.com/mystor/synstructure
 
     --------------------------------------------------------------------------------
@@ -9323,7 +9976,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - ipnet 2.12.2
+        - ipnet v2.12.2
             Repository: https://github.com/krisprice/ipnet
 
     --------------------------------------------------------------------------------
@@ -9346,13 +9999,13 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - resvg 0.45.1
+        - resvg v0.45.1
             Repository: https://github.com/linebender/resvg
-        - resvg 0.50.0
+        - resvg v0.50.0
             Repository: https://github.com/linebender/resvg
-        - usvg 0.45.1
+        - usvg v0.45.1
             Repository: https://github.com/linebender/resvg
-        - usvg 0.50.0
+        - usvg v0.50.0
             Repository: https://github.com/linebender/resvg
 
     --------------------------------------------------------------------------------
@@ -9393,7 +10046,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - rand 0.10.3
+        - rand v0.10.3
             Repository: https://github.com/rust-random/rand
 
     --------------------------------------------------------------------------------
@@ -9435,7 +10088,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - iced 0.14.0
+        - iced v0.14.0
             Repository: https://github.com/iced-rs/iced
 
     --------------------------------------------------------------------------------
@@ -9469,7 +10122,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - window_clipboard 0.5.1
+        - window_clipboard v0.5.1
             Repository: https://github.com/hecrj/window_clipboard
 
     --------------------------------------------------------------------------------
@@ -9503,7 +10156,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - rangemap 1.8.0
+        - rangemap v1.8.0
             Repository: https://github.com/jeffparsons/rangemap
 
     --------------------------------------------------------------------------------
@@ -9526,7 +10179,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - wasmtimer 0.4.3
+        - wasmtimer v0.4.3
             Repository: https://github.com/whizsid/wasmtimer-rs
 
     --------------------------------------------------------------------------------
@@ -9562,7 +10215,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - as-raw-xcb-connection 1.0.1
+        - as-raw-xcb-connection v1.0.1
             Repository: https://github.com/psychon/as-raw-xcb-connection
 
     --------------------------------------------------------------------------------
@@ -9603,9 +10256,9 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - x11rb-protocol 0.13.2
+        - x11rb-protocol v0.13.2
             Repository: https://github.com/psychon/x11rb
-        - x11rb 0.13.2
+        - x11rb v0.13.2
             Repository: https://github.com/psychon/x11rb
 
     --------------------------------------------------------------------------------
@@ -9646,7 +10299,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - softbuffer 0.4.8
+        - softbuffer v0.4.8
             Repository: https://github.com/rust-windowing/softbuffer
 
     --------------------------------------------------------------------------------
@@ -9682,9 +10335,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - zerocopy-derive 0.8.59
+        - zerocopy-derive v0.8.59
             Repository: https://github.com/google/zerocopy
-        - zerocopy 0.8.59
+        - zerocopy v0.8.59
             Repository: https://github.com/google/zerocopy
 
     --------------------------------------------------------------------------------
@@ -9726,13 +10379,13 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - encoding_rs 0.8.44
+        - encoding_rs v0.8.44
             Repository: https://github.com/hsivonen/encoding_rs
-        - multiversion_no_op 1.0.0
+        - multiversion_no_op v1.0.0
             Repository: https://github.com/hsivonen/multiversion_no_op
-        - utf8_iter 1.1.0
+        - utf8_iter v1.1.0
             Repository: https://github.com/hsivonen/utf8_iter
-        - utf_types 1.0.0
+        - utf_types v1.0.0
             Repository: https://github.com/hsivonen/utf_types
 
     --------------------------------------------------------------------------------
@@ -9773,7 +10426,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - wayland-protocols 0.32.13
+        - wayland-protocols v0.32.13
             Repository: https://github.com/smithay/wayland-rs
 
     --------------------------------------------------------------------------------
@@ -9822,7 +10475,7 @@ The above is the version of the MIT "Expat" License used by X.org:
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - lru 0.16.4
+        - lru v0.16.4
             Repository: https://github.com/jeromefroe/lru-rs.git
 
     --------------------------------------------------------------------------------
@@ -9858,7 +10511,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - fs_extra 1.3.0
+        - fs_extra v1.3.0
             Repository: https://github.com/webdesus/fs_extra
 
     --------------------------------------------------------------------------------
@@ -9895,7 +10548,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - imagesize 0.15.0
+        - imagesize v0.15.0
             Repository: https://github.com/Roughsketch/imagesize
 
     --------------------------------------------------------------------------------
@@ -9932,7 +10585,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - static_assertions 1.1.0
+        - static_assertions v1.1.0
             Repository: https://github.com/nvzqz/static-assertions-rs
 
     --------------------------------------------------------------------------------
@@ -9969,11 +10622,11 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - darling 0.24.1
+        - darling v0.24.1
             Repository: https://github.com/TedDriggs/darling
-        - darling_core 0.24.1
+        - darling_core v0.24.1
             Repository: https://github.com/TedDriggs/darling
-        - darling_macro 0.24.1
+        - darling_macro v0.24.1
             Repository: https://github.com/TedDriggs/darling
 
     --------------------------------------------------------------------------------
@@ -10010,7 +10663,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - crc 3.4.0
+        - crc v3.4.0
             Repository: https://github.com/mrhooray/crc-rs.git
 
     --------------------------------------------------------------------------------
@@ -10047,7 +10700,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - num-format 0.4.4
+        - num-format v0.4.4
             Repository: https://github.com/bcmyers/num-format
 
     --------------------------------------------------------------------------------
@@ -10084,7 +10737,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - crc32fast 1.5.2
+        - crc32fast v1.5.2
             Repository: https://github.com/srijs/rust-crc32fast
 
     --------------------------------------------------------------------------------
@@ -10121,7 +10774,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - ordered-multimap 0.7.3
+        - ordered-multimap v0.7.3
             Repository: https://github.com/sgodwincs/ordered-multimap-rs
 
     --------------------------------------------------------------------------------
@@ -10158,7 +10811,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - crc-catalog 2.5.0
+        - crc-catalog v2.5.0
             Repository: https://github.com/akhilles/crc-catalog.git
 
     --------------------------------------------------------------------------------
@@ -10195,9 +10848,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - bytemuck 1.25.2
+        - bytemuck v1.25.2
             Repository: https://github.com/Lokathor/bytemuck
-        - bytemuck_derive 1.12.1
+        - bytemuck_derive v1.12.1
             Repository: https://github.com/Lokathor/bytemuck
 
     --------------------------------------------------------------------------------
@@ -10222,7 +10875,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - rgb 0.8.53
+        - rgb v0.8.53
             Repository: https://github.com/kornelski/rust-rgb
 
     --------------------------------------------------------------------------------
@@ -10259,7 +10912,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - guillotiere 0.6.2
+        - guillotiere v0.6.2
             Repository: https://github.com/nical/guillotiere
 
     --------------------------------------------------------------------------------
@@ -10296,7 +10949,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - raw-window-handle 0.6.2
+        - raw-window-handle v0.6.2
             Repository: https://github.com/rust-windowing/raw-window-handle
 
     --------------------------------------------------------------------------------
@@ -10333,7 +10986,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - convert_case 0.6.0
+        - convert_case v0.6.0
             Repository: https://github.com/rutrum/convert-case
 
     --------------------------------------------------------------------------------
@@ -10370,7 +11023,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - cfg_aliases 0.2.2
+        - cfg_aliases v0.2.2
             Repository: https://github.com/katharostech/cfg_aliases
 
     --------------------------------------------------------------------------------
@@ -10395,7 +11048,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - android-properties 0.2.2
+        - android-properties v0.2.2
             Repository: https://github.com/miklelappo/android-properties
 
     --------------------------------------------------------------------------------
@@ -10432,7 +11085,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - xcursor 0.3.11
+        - xcursor v0.3.11
             Repository: https://github.com/esposm03/xcursor-rs
 
     --------------------------------------------------------------------------------
@@ -10469,7 +11122,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - float_next_after 1.0.0
+        - float_next_after v1.0.0
             Repository: https://gitlab.com/bronsonbdevost/next_afterf
 
     --------------------------------------------------------------------------------
@@ -10508,7 +11161,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - sys-locale 0.3.2
+        - sys-locale v0.3.2
             Repository: https://github.com/1Password/sys-locale
 
     --------------------------------------------------------------------------------
@@ -10545,7 +11198,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - rustls-platform-verifier 0.7.1
+        - rustls-platform-verifier v0.7.1
             Repository: https://github.com/rustls/rustls-platform-verifier
 
     --------------------------------------------------------------------------------
@@ -10582,7 +11235,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - sctk-adwaita 0.10.1
+        - sctk-adwaita v0.10.1
             Repository: https://github.com/PolyMeilex/sctk-adwaita
 
     --------------------------------------------------------------------------------
@@ -10619,7 +11272,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - dlv-list 0.5.2
+        - dlv-list v0.5.2
             Repository: https://github.com/sgodwincs/dlv-list-rs
 
     --------------------------------------------------------------------------------
@@ -10655,7 +11308,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - libredox 0.1.25
+        - libredox v0.1.25
             Repository: https://gitlab.redox-os.org/redox-os/libredox.git
 
     --------------------------------------------------------------------------------
@@ -10692,7 +11345,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - tiny-xlib 0.2.5
+        - tiny-xlib v0.2.5
             Repository: https://github.com/rust-windowing/tiny-xlib
 
     --------------------------------------------------------------------------------
@@ -10729,7 +11382,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - range-alloc 0.1.5
+        - range-alloc v0.1.5
             Repository: https://github.com/gfx-rs/range-alloc
 
     --------------------------------------------------------------------------------
@@ -10766,7 +11419,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - web-time 1.1.0
+        - web-time v1.1.0
             Repository: https://github.com/daxpedda/web-time
 
     --------------------------------------------------------------------------------
@@ -10803,7 +11456,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - iced_fonts 0.3.0
+        - iced_fonts v0.3.0
             Repository: https://github.com/Redhawk18/iced_fonts
 
     --------------------------------------------------------------------------------
@@ -10840,7 +11493,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - core_maths 0.1.1
+        - core_maths v0.1.1
             Repository: https://github.com/robertbastian/core_maths
 
     --------------------------------------------------------------------------------
@@ -10876,7 +11529,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - lilt 0.8.2
+        - lilt v0.8.2
             Repository: https://github.com/cyypherus/lilt
 
     --------------------------------------------------------------------------------
@@ -10913,7 +11566,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - json5 1.3.8
+        - json5 v1.3.8
             Repository: https://github.com/callum-oakley/json5-rs
 
     --------------------------------------------------------------------------------
@@ -10950,21 +11603,21 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - naga 27.0.3
+        - naga v27.0.3
             Repository: https://github.com/gfx-rs/wgpu
-        - wgpu-core-deps-apple 27.0.0
+        - wgpu-core-deps-apple v27.0.0
             Repository: https://github.com/gfx-rs/wgpu
-        - wgpu-core-deps-emscripten 27.0.0
+        - wgpu-core-deps-emscripten v27.0.0
             Repository: https://github.com/gfx-rs/wgpu
-        - wgpu-core-deps-windows-linux-android 27.0.0
+        - wgpu-core-deps-windows-linux-android v27.0.0
             Repository: https://github.com/gfx-rs/wgpu
-        - wgpu-core 27.0.3
+        - wgpu-core v27.0.3
             Repository: https://github.com/gfx-rs/wgpu
-        - wgpu-hal 27.0.4
+        - wgpu-hal v27.0.4
             Repository: https://github.com/gfx-rs/wgpu
-        - wgpu-types 27.0.1
+        - wgpu-types v27.0.1
             Repository: https://github.com/gfx-rs/wgpu
-        - wgpu 27.0.1
+        - wgpu v27.0.1
             Repository: https://github.com/gfx-rs/wgpu
 
     --------------------------------------------------------------------------------
@@ -11001,193 +11654,193 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - block2 0.5.1
+        - block2 v0.5.1
             Repository: https://github.com/madsmtm/objc2
-        - block2 0.6.2
+        - block2 v0.6.2
             Repository: https://github.com/madsmtm/objc2
-        - block 0.1.6
+        - block v0.1.6
             Repository: http://github.com/SSheldon/rust-block
-        - chrono 0.4.45
+        - chrono v0.4.45
             Repository: https://github.com/chronotope/chrono
-        - dark-light 3.0.0
+        - dark-light v3.0.0
             Repository: https://github.com/rust-dark-light/rust-dark-light
-        - dispatch 0.2.0
+        - dispatch v0.2.0
             Repository: http://github.com/SSheldon/rust-dispatch
-        - dpi 0.1.2
+        - dpi v0.1.2
             Repository: https://github.com/rust-windowing/winit
-        - dry-mods 0.1.5
+        - dry-mods v0.1.5
             Repository: https://github.com/tigerros/dry-mods
-        - fast-concat-macro 1.0.2
+        - fast-concat-macro v1.0.2
             Repository: https://github.com/tigerros/fast-concat
-        - fast-concat 1.0.2
+        - fast-concat v1.0.2
             Repository: https://github.com/tigerros/fast-concat
-        - gpu-alloc-types 0.3.1
+        - gpu-alloc-types v0.3.1
             Repository: https://github.com/zakarumych/gpu-alloc
-        - gpu-alloc 0.6.2
+        - gpu-alloc v0.6.2
             Repository: https://github.com/zakarumych/gpu-alloc
-        - gpu-descriptor-types 0.2.0
+        - gpu-descriptor-types v0.2.0
             Repository: https://github.com/zakarumych/gpu-descriptor
-        - gpu-descriptor 0.3.2
+        - gpu-descriptor v0.3.2
             Repository: https://github.com/zakarumych/gpu-descriptor
-        - iced_core 0.14.0
+        - iced_core v0.14.0
             Repository: https://github.com/iced-rs/iced
-        - iced_debug 0.14.0
+        - iced_debug v0.14.0
             Repository: https://github.com/iced-rs/iced
-        - iced_fonts_macros 0.3.0
+        - iced_fonts_macros v0.3.0
             Repository: https://github.com/Redhawk18/iced_fonts
-        - iced_futures 0.14.0
+        - iced_futures v0.14.0
             Repository: https://github.com/iced-rs/iced
-        - iced_graphics 0.14.0
+        - iced_graphics v0.14.0
             Repository: https://github.com/iced-rs/iced
-        - iced_program 0.14.0
+        - iced_program v0.14.0
             Repository: https://github.com/iced-rs/iced
-        - iced_renderer 0.14.0
+        - iced_renderer v0.14.0
             Repository: https://github.com/iced-rs/iced
-        - iced_runtime 0.14.0
+        - iced_runtime v0.14.0
             Repository: https://github.com/iced-rs/iced
-        - iced_tiny_skia 0.14.1
+        - iced_tiny_skia v0.14.1
             Repository: https://github.com/iced-rs/iced
-        - iced_wgpu 0.14.0
+        - iced_wgpu v0.14.0
             Repository: https://github.com/iced-rs/iced
-        - iced_widget 0.14.2
+        - iced_widget v0.14.2
             Repository: https://github.com/iced-rs/iced
-        - iced_winit 0.14.1
+        - iced_winit v0.14.1
             Repository: https://github.com/iced-rs/iced
-        - jni-macros 0.22.4
+        - jni-macros v0.22.4
             Repository: https://github.com/jni-rs/jni-rs
-        - jni-sys-macros 0.4.1
+        - jni-sys-macros v0.4.1
             Repository: https://github.com/jni-rs/jni-sys
-        - jni 0.22.4
+        - jni v0.22.4
             Repository: https://github.com/jni-rs/jni-rs
-        - libm 0.2.16
+        - libm v0.2.16
             Repository: https://github.com/rust-lang/compiler-builtins
-        - lyon 1.0.19
+        - lyon v1.0.19
             Repository: https://github.com/nical/lyon
-        - lyon_algorithms 1.0.22
+        - lyon_algorithms v1.0.22
             Repository: https://github.com/nical/lyon
-        - lyon_geom 1.0.20
+        - lyon_geom v1.0.20
             Repository: https://github.com/nical/lyon
-        - lyon_path 1.0.19
+        - lyon_path v1.0.19
             Repository: https://github.com/nical/lyon
-        - lyon_tessellation 1.0.23
+        - lyon_tessellation v1.0.23
             Repository: https://github.com/nical/lyon
-        - malloc_buf 0.0.6
+        - malloc_buf v0.0.6
             Repository: https://github.com/SSheldon/malloc_buf
-        - ndk-context 0.1.1
+        - ndk-context v0.1.1
             Repository: https://github.com/rust-windowing/android-ndk-rs
-        - ndk-sys 0.6.0+11769913
+        - ndk-sys v0.6.0+11769913
             Repository: https://github.com/rust-mobile/ndk
-        - ndk 0.9.0
+        - ndk v0.9.0
             Repository: https://github.com/rust-mobile/ndk
-        - nom_permutation 1.0.0
+        - nom_permutation v1.0.0
             Repository: https://github.com/Stargateur/nom_permutation
-        - objc-sys 0.3.5
+        - objc-sys v0.3.5
             Repository: https://github.com/madsmtm/objc2
-        - objc2-app-kit 0.2.2
+        - objc2-app-kit v0.2.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2-app-kit 0.3.2
+        - objc2-app-kit v0.3.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2-cloud-kit 0.3.2
+        - objc2-cloud-kit v0.3.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2-core-data 0.3.2
+        - objc2-core-data v0.3.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2-core-foundation 0.3.2
+        - objc2-core-foundation v0.3.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2-core-graphics 0.3.2
+        - objc2-core-graphics v0.3.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2-core-image 0.3.2
+        - objc2-core-image v0.3.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2-core-text 0.3.2
+        - objc2-core-text v0.3.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2-core-video 0.3.2
+        - objc2-core-video v0.3.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2-encode 4.1.0
+        - objc2-encode v4.1.0
             Repository: https://github.com/madsmtm/objc2
-        - objc2-foundation 0.2.2
+        - objc2-foundation v0.2.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2-foundation 0.3.2
+        - objc2-foundation v0.3.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2-quartz-core 0.3.2
+        - objc2-quartz-core v0.3.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2-ui-kit 0.2.2
+        - objc2-ui-kit v0.2.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2 0.5.2
+        - objc2 v0.5.2
             Repository: https://github.com/madsmtm/objc2
-        - objc2 0.6.4
+        - objc2 v0.6.4
             Repository: https://github.com/madsmtm/objc2
-        - profiling 1.0.18
+        - profiling v1.0.18
             Repository: https://github.com/aclysma/profiling
-        - r-efi 5.3.0
+        - r-efi v5.3.0
             Repository: https://github.com/r-efi/r-efi
-        - r-efi 6.0.0
+        - r-efi v6.0.0
             Repository: https://github.com/r-efi/r-efi
-        - rustls-platform-verifier-android 0.2.0
+        - rustls-platform-verifier-android v0.2.0
             Repository: https://github.com/rustls/rustls-platform-verifier
-        - svg_fmt 0.4.5
+        - svg_fmt v0.4.5
             Repository: https://github.com/nical/rust_debug
-        - windows-collections 0.3.2
+        - windows-collections v0.3.2
             Repository: https://github.com/microsoft/windows-rs
-        - windows-core 0.58.0
+        - windows-core v0.58.0
             Repository: https://github.com/microsoft/windows-rs
-        - windows-core 0.62.2
+        - windows-core v0.62.2
             Repository: https://github.com/microsoft/windows-rs
-        - windows-future 0.3.2
+        - windows-future v0.3.2
             Repository: https://github.com/microsoft/windows-rs
-        - windows-implement 0.58.0
+        - windows-implement v0.58.0
             Repository: https://github.com/microsoft/windows-rs
-        - windows-implement 0.60.2
+        - windows-implement v0.60.2
             Repository: https://github.com/microsoft/windows-rs
-        - windows-interface 0.58.0
+        - windows-interface v0.58.0
             Repository: https://github.com/microsoft/windows-rs
-        - windows-interface 0.59.3
+        - windows-interface v0.59.3
             Repository: https://github.com/microsoft/windows-rs
-        - windows-link 0.2.1
+        - windows-link v0.2.1
             Repository: https://github.com/microsoft/windows-rs
-        - windows-numerics 0.3.1
+        - windows-numerics v0.3.1
             Repository: https://github.com/microsoft/windows-rs
-        - windows-registry 0.6.1
+        - windows-registry v0.6.1
             Repository: https://github.com/microsoft/windows-rs
-        - windows-result 0.2.0
+        - windows-result v0.2.0
             Repository: https://github.com/microsoft/windows-rs
-        - windows-result 0.4.1
+        - windows-result v0.4.1
             Repository: https://github.com/microsoft/windows-rs
-        - windows-strings 0.1.0
+        - windows-strings v0.1.0
             Repository: https://github.com/microsoft/windows-rs
-        - windows-strings 0.5.1
+        - windows-strings v0.5.1
             Repository: https://github.com/microsoft/windows-rs
-        - windows-sys 0.52.0
+        - windows-sys v0.52.0
             Repository: https://github.com/microsoft/windows-rs
-        - windows-sys 0.59.0
+        - windows-sys v0.59.0
             Repository: https://github.com/microsoft/windows-rs
-        - windows-sys 0.61.2
+        - windows-sys v0.61.2
             Repository: https://github.com/microsoft/windows-rs
-        - windows-targets 0.52.6
+        - windows-targets v0.52.6
             Repository: https://github.com/microsoft/windows-rs
-        - windows-threading 0.2.1
+        - windows-threading v0.2.1
             Repository: https://github.com/microsoft/windows-rs
-        - windows 0.58.0
+        - windows v0.58.0
             Repository: https://github.com/microsoft/windows-rs
-        - windows 0.62.2
+        - windows v0.62.2
             Repository: https://github.com/microsoft/windows-rs
-        - windows_aarch64_gnullvm 0.52.6
+        - windows_aarch64_gnullvm v0.52.6
             Repository: https://github.com/microsoft/windows-rs
-        - windows_aarch64_msvc 0.52.6
+        - windows_aarch64_msvc v0.52.6
             Repository: https://github.com/microsoft/windows-rs
-        - windows_i686_gnu 0.52.6
+        - windows_i686_gnu v0.52.6
             Repository: https://github.com/microsoft/windows-rs
-        - windows_i686_gnullvm 0.52.6
+        - windows_i686_gnullvm v0.52.6
             Repository: https://github.com/microsoft/windows-rs
-        - windows_i686_msvc 0.52.6
+        - windows_i686_msvc v0.52.6
             Repository: https://github.com/microsoft/windows-rs
-        - windows_x86_64_gnu 0.52.6
+        - windows_x86_64_gnu v0.52.6
             Repository: https://github.com/microsoft/windows-rs
-        - windows_x86_64_gnullvm 0.52.6
+        - windows_x86_64_gnullvm v0.52.6
             Repository: https://github.com/microsoft/windows-rs
-        - windows_x86_64_msvc 0.52.6
+        - windows_x86_64_msvc v0.52.6
             Repository: https://github.com/microsoft/windows-rs
-        - zune-core 0.4.12
+        - zune-core v0.4.12
             Repository: https://crates.io/crates/zune-core
-        - zune-jpeg 0.4.21
+        - zune-jpeg v0.4.21
             Repository: https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg
 
     --------------------------------------------------------------------------------
@@ -11221,7 +11874,7 @@ USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - objc 0.2.7
+        - objc v0.2.7
             Repository: http://github.com/SSheldon/rust-objc
 
     --------------------------------------------------------------------------------
@@ -11258,9 +11911,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - tokio-util 0.7.20
+        - tokio-util v0.7.20
             Repository: https://github.com/tokio-rs/tokio
-        - tokio 1.54.1
+        - tokio v1.54.1
             Repository: https://github.com/tokio-rs/tokio
 
     --------------------------------------------------------------------------------
@@ -11297,7 +11950,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - simd-adler32 0.3.10
+        - simd-adler32 v0.3.10
             Repository: https://github.com/mcountryman/simd-adler32
 
     --------------------------------------------------------------------------------
@@ -11334,9 +11987,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - zune-core 0.5.3
+        - zune-core v0.5.3
             Repository: https://github.com/etemesi254/zune-image
-        - zune-jpeg 0.5.15
+        - zune-jpeg v0.5.15
             Repository: https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg
 
     --------------------------------------------------------------------------------
@@ -11373,9 +12026,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - miniz_oxide 0.8.9
+        - miniz_oxide v0.8.9
             Repository: https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
-        - miniz_oxide 0.9.1
+        - miniz_oxide v0.9.1
             Repository: https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
 
     --------------------------------------------------------------------------------
@@ -11416,9 +12069,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - miniz_oxide 0.8.9
+        - miniz_oxide v0.8.9
             Repository: https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
-        - miniz_oxide 0.9.1
+        - miniz_oxide v0.9.1
             Repository: https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
 
     --------------------------------------------------------------------------------
@@ -11458,9 +12111,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - fdeflate 0.3.7
+        - fdeflate v0.3.7
             Repository: https://github.com/image-rs/fdeflate
-        - image-webp 0.2.4
+        - image-webp v0.2.4
             Repository: https://github.com/image-rs/image-webp
 
     --------------------------------------------------------------------------------
@@ -11501,7 +12154,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - simdutf8 0.1.5
+        - simdutf8 v0.1.5
             Repository: https://github.com/rusticstuff/simdutf8
 
     --------------------------------------------------------------------------------
@@ -11535,13 +12188,13 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - android-activity 0.6.1
+        - android-activity v0.6.1
             Repository: https://github.com/rust-mobile/android-activity
-        - half 2.7.1
+        - half v2.7.1
             Repository: https://github.com/VoidStarKat/half-rs
-        - ident_case 1.0.1
+        - ident_case v1.0.1
             Repository: https://github.com/TedDriggs/ident_case
-        - linebender_resource_handle 0.1.1
+        - linebender_resource_handle v0.1.1
             Repository: https://github.com/linebender/raw_resource_handle
 
     --------------------------------------------------------------------------------
@@ -11576,7 +12229,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - imagesize 0.13.0
+        - imagesize v0.13.0
             Repository: https://github.com/Roughsketch/imagesize
 
     --------------------------------------------------------------------------------
@@ -11613,7 +12266,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - unicode-script 0.5.8
+        - unicode-script v0.5.8
             Repository: https://github.com/unicode-rs/unicode-script
 
     --------------------------------------------------------------------------------
@@ -11656,7 +12309,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - iced_aw 0.14.1
+        - iced_aw v0.14.1
             Repository: https://github.com/iced-rs/iced_aw
 
     --------------------------------------------------------------------------------
@@ -11693,7 +12346,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - fontconfig-parser 0.5.8
+        - fontconfig-parser v0.5.8
             Repository: https://github.com/Riey/fontconfig-parser
 
     --------------------------------------------------------------------------------
@@ -11730,7 +12383,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - wayland-protocols-plasma 0.3.12
+        - wayland-protocols-plasma v0.3.12
             Repository: https://github.com/smithay/wayland-rs
 
     --------------------------------------------------------------------------------
@@ -11765,9 +12418,9 @@ OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - async-recursion 1.1.1
+        - async-recursion v1.1.1
             Repository: https://github.com/dcchut/async-recursion
-        - rustc-hash 2.1.3
+        - rustc-hash v2.1.3
             Repository: https://github.com/rust-lang/rustc-hash
 
     --------------------------------------------------------------------------------
@@ -11805,149 +12458,149 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - adler2 2.0.1
+        - adler2 v2.0.1
             Repository: https://github.com/oyvindln/adler2
-        - anyhow 1.0.105
+        - anyhow v1.0.105
             Repository: https://github.com/dtolnay/anyhow
-        - async-channel 2.5.0
+        - async-channel v2.5.0
             Repository: https://github.com/smol-rs/async-channel
-        - async-executor 1.14.0
+        - async-executor v1.14.0
             Repository: https://github.com/smol-rs/async-executor
-        - async-io 2.6.0
+        - async-io v2.6.0
             Repository: https://github.com/smol-rs/async-io
-        - async-lock 3.4.2
+        - async-lock v3.4.2
             Repository: https://github.com/smol-rs/async-lock
-        - async-process 2.5.0
+        - async-process v2.5.0
             Repository: https://github.com/smol-rs/async-process
-        - async-signal 0.2.14
+        - async-signal v0.2.14
             Repository: https://github.com/smol-rs/async-signal
-        - async-task 4.7.1
+        - async-task v4.7.1
             Repository: https://github.com/smol-rs/async-task
-        - async-trait 0.1.92
+        - async-trait v0.1.92
             Repository: https://github.com/dtolnay/async-trait
-        - atomic-waker 1.1.2
+        - atomic-waker v1.1.2
             Repository: https://github.com/smol-rs/atomic-waker
-        - blocking 1.7.0
+        - blocking v1.7.0
             Repository: https://github.com/smol-rs/blocking
-        - concurrent-queue 2.5.0
+        - concurrent-queue v2.5.0
             Repository: https://github.com/smol-rs/concurrent-queue
-        - cryoglyph 0.1.0
+        - cryoglyph v0.1.0
             Repository: https://github.com/iced-rs/cryoglyph
-        - displaydoc 0.2.7
+        - displaydoc v0.2.7
             Repository: https://github.com/yaahc/displaydoc
-        - endi 1.1.1
+        - endi v1.1.1
             Repository: https://github.com/zeenix/endi
-        - erased-serde 0.4.11
+        - erased-serde v0.4.11
             Repository: https://github.com/dtolnay/erased-serde
-        - event-listener-strategy 0.5.4
+        - event-listener-strategy v0.5.4
             Repository: https://github.com/smol-rs/event-listener-strategy
-        - event-listener 5.4.2
+        - event-listener v5.4.2
             Repository: https://github.com/smol-rs/event-listener
-        - fastrand 2.5.0
+        - fastrand v2.5.0
             Repository: https://github.com/smol-rs/fastrand
-        - futures-lite 2.6.1
+        - futures-lite v2.6.1
             Repository: https://github.com/smol-rs/futures-lite
-        - glam 0.25.0
+        - glam v0.25.0
             Repository: https://github.com/bitshifter/glam-rs
-        - hermit-abi 0.5.3
+        - hermit-abi v0.5.3
             Repository: https://github.com/hermit-os/hermit-rs
-        - itoa 1.0.18
+        - itoa v1.0.18
             Repository: https://github.com/dtolnay/itoa
-        - khronos-egl 6.0.0
+        - khronos-egl v6.0.0
             Repository: https://github.com/timothee-haudebourg/khronos-egl
-        - linux-raw-sys 0.12.1
+        - linux-raw-sys v0.12.1
             Repository: https://github.com/sunfishcode/linux-raw-sys
-        - linux-raw-sys 0.4.15
+        - linux-raw-sys v0.4.15
             Repository: https://github.com/sunfishcode/linux-raw-sys
-        - num_enum 0.7.6
+        - num_enum v0.7.6
             Repository: https://github.com/illicitonion/num_enum
-        - num_enum_derive 0.7.6
+        - num_enum_derive v0.7.6
             Repository: https://github.com/illicitonion/num_enum
-        - once_cell 1.21.4
+        - once_cell v1.21.4
             Repository: https://github.com/matklad/once_cell
-        - ordered-stream 0.2.0
+        - ordered-stream v0.2.0
             Repository: https://github.com/danieldg/ordered-stream
-        - parking 2.2.1
+        - parking v2.2.1
             Repository: https://github.com/smol-rs/parking
-        - paste 1.0.15
+        - paste v1.0.15
             Repository: https://github.com/dtolnay/paste
-        - pathdiff 0.2.3
+        - pathdiff v0.2.3
             Repository: https://github.com/Manishearth/pathdiff
-        - pin-project-internal 1.1.13
+        - pin-project-internal v1.1.13
             Repository: https://github.com/taiki-e/pin-project
-        - pin-project-lite 0.2.17
+        - pin-project-lite v0.2.17
             Repository: https://github.com/taiki-e/pin-project-lite
-        - pin-project 1.1.13
+        - pin-project v1.1.13
             Repository: https://github.com/taiki-e/pin-project
-        - piper 0.2.5
+        - piper v0.2.5
             Repository: https://github.com/smol-rs/piper
-        - polling 3.11.0
+        - polling v3.11.0
             Repository: https://github.com/smol-rs/polling
-        - portable-atomic-util 0.2.8
+        - portable-atomic-util v0.2.8
             Repository: https://github.com/taiki-e/portable-atomic-util
-        - portable-atomic 1.15.0
+        - portable-atomic v1.15.0
             Repository: https://github.com/taiki-e/portable-atomic
-        - proc-macro-crate 3.5.0
+        - proc-macro-crate v3.5.0
             Repository: https://github.com/bkchr/proc-macro-crate
-        - proc-macro2 1.0.107
+        - proc-macro2 v1.0.107
             Repository: https://github.com/dtolnay/proc-macro2
-        - quote 1.0.47
+        - quote v1.0.47
             Repository: https://github.com/dtolnay/quote
-        - rustc-hash 1.1.0
+        - rustc-hash v1.1.0
             Repository: https://github.com/rust-lang-nursery/rustc-hash
-        - rustix 0.38.44
+        - rustix v0.38.44
             Repository: https://github.com/bytecodealliance/rustix
-        - rustix 1.1.5
+        - rustix v1.1.5
             Repository: https://github.com/bytecodealliance/rustix
-        - rustversion 1.0.23
+        - rustversion v1.0.23
             Repository: https://github.com/dtolnay/rustversion
-        - semver 1.0.28
+        - semver v1.0.28
             Repository: https://github.com/dtolnay/semver
-        - serde-untagged 0.1.9
+        - serde-untagged v0.1.9
             Repository: https://github.com/dtolnay/serde-untagged
-        - serde 1.0.229
+        - serde v1.0.229
             Repository: https://github.com/serde-rs/serde
-        - serde_core 1.0.229
+        - serde_core v1.0.229
             Repository: https://github.com/serde-rs/serde
-        - serde_derive 1.0.229
+        - serde_derive v1.0.229
             Repository: https://github.com/serde-rs/serde
-        - serde_json 1.0.154
+        - serde_json v1.0.154
             Repository: https://github.com/serde-rs/json
-        - serde_repr 0.1.21
+        - serde_repr v0.1.21
             Repository: https://github.com/dtolnay/serde-repr
-        - simd_cesu8 1.2.0
+        - simd_cesu8 v1.2.0
             Repository: https://github.com/seancroach/simd_cesu8
-        - smol_str 0.2.2
+        - smol_str v0.2.2
             Repository: https://github.com/rust-analyzer/smol_str
-        - syn 2.0.119
+        - syn v2.0.119
             Repository: https://github.com/dtolnay/syn
-        - syn 3.0.6
+        - syn v3.0.6
             Repository: https://github.com/dtolnay/syn
-        - thiserror-impl 1.0.69
+        - thiserror-impl v1.0.69
             Repository: https://github.com/dtolnay/thiserror
-        - thiserror-impl 2.0.21
+        - thiserror-impl v2.0.21
             Repository: https://github.com/dtolnay/thiserror
-        - thiserror 1.0.69
+        - thiserror v1.0.69
             Repository: https://github.com/dtolnay/thiserror
-        - thiserror 2.0.21
+        - thiserror v2.0.21
             Repository: https://github.com/dtolnay/thiserror
-        - typeid 1.0.3
+        - typeid v1.0.3
             Repository: https://github.com/dtolnay/typeid
-        - unicode-ident 1.0.26
+        - unicode-ident v1.0.26
             Repository: https://github.com/dtolnay/unicode-ident
-        - wasi 0.11.1+wasi-snapshot-preview1
+        - wasi v0.11.1+wasi-snapshot-preview1
             Repository: https://github.com/bytecodealliance/wasi
-        - wasip2 1.0.4+wasi-0.2.12
+        - wasip2 v1.0.4+wasi-0.2.12
             Repository: https://github.com/bytecodealliance/wasi-rs
-        - wasm-streams 0.5.0
+        - wasm-streams v0.5.0
             Repository: https://github.com/MattiasBuelens/wasm-streams/
-        - wit-bindgen 0.57.1
+        - wit-bindgen v0.57.1
             Repository: https://github.com/bytecodealliance/wit-bindgen
-        - x11-dl 2.21.0
+        - x11-dl v2.21.0
             Repository: https://github.com/AltF02/x11-rs.git
-        - zmij 1.0.23
+        - zmij v1.0.23
             Repository: https://github.com/dtolnay/zmij
-        - zvariant_utils 4.2.0
+        - zvariant_utils v4.2.0
             Repository: https://github.com/z-galaxy/zbus/
 
     --------------------------------------------------------------------------------
@@ -11986,7 +12639,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - glow 0.16.0
+        - glow v0.16.0
             Repository: https://github.com/grovesNL/glow
 
     --------------------------------------------------------------------------------
@@ -12024,7 +12677,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - allocator-api2 0.2.22
+        - allocator-api2 v0.2.22
             Repository: https://github.com/zakarumych/allocator-api2
 
     --------------------------------------------------------------------------------
@@ -12063,7 +12716,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - winnow 1.0.4
+        - winnow v1.0.4
             Repository: https://github.com/winnow-rs/winnow
 
     --------------------------------------------------------------------------------
@@ -12097,9 +12750,9 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - constcat 0.6.1
+        - constcat v0.6.1
             Repository: https://github.com/rossmacarthur/constcat
-        - siphasher 1.0.4
+        - siphasher v1.0.4
             Repository: https://github.com/jedisct1/rust-siphash
 
     --------------------------------------------------------------------------------
@@ -12132,7 +12785,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - ctor 0.10.1
+        - ctor v0.10.1
             Repository: https://github.com/mmastrac/rust-ctor
 
     --------------------------------------------------------------------------------
@@ -12152,7 +12805,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - tinyvec 1.13.3
+        - tinyvec v1.13.3
             Repository: https://github.com/Lokathor/tinyvec
 
     --------------------------------------------------------------------------------
@@ -12173,7 +12826,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - android_system_properties 0.1.6
+        - android_system_properties v0.1.6
             Repository: https://github.com/nical/android_system_properties
 
     --------------------------------------------------------------------------------
@@ -12209,7 +12862,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - tracing-core 0.1.36
+        - tracing-core v0.1.36
             Repository: https://github.com/tokio-rs/tracing
 
     --------------------------------------------------------------------------------
@@ -12246,7 +12899,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - typenum 1.20.1
+        - typenum v1.20.1
             Repository: https://github.com/paholg/typenum
 
     --------------------------------------------------------------------------------
@@ -12283,7 +12936,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - xml-rs 0.8.29
+        - xml-rs v0.8.29
             Repository: https://github.com/kornelski/xml-rs
 
     --------------------------------------------------------------------------------
@@ -12320,7 +12973,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - rust-ini 0.21.3
+        - rust-ini v0.21.3
             Repository: https://github.com/zonyitoo/rust-ini
 
     --------------------------------------------------------------------------------
@@ -12345,7 +12998,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - base64 0.22.1
+        - base64 v0.22.1
             Repository: https://github.com/marshallpierce/rust-base64
 
     --------------------------------------------------------------------------------
@@ -12382,15 +13035,15 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - byteorder-lite 0.1.0
+        - byteorder-lite v0.1.0
             Repository: https://github.com/image-rs/byteorder-lite
-        - byteorder 1.5.0
+        - byteorder v1.5.0
             Repository: https://github.com/BurntSushi/byteorder
-        - memchr 2.8.3
+        - memchr v2.8.3
             Repository: https://github.com/BurntSushi/memchr
-        - ucd-trie 0.1.8
+        - ucd-trie v0.1.8
             Repository: https://github.com/BurntSushi/ucd-generate
-        - walkdir 2.5.0
+        - walkdir v2.5.0
             Repository: https://github.com/BurntSushi/walkdir
 
     --------------------------------------------------------------------------------
@@ -12427,7 +13080,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - yaml-rust2 0.11.1
+        - yaml-rust2 v0.11.1
             Repository: https://github.com/Ethiraric/yaml-rust2
 
     --------------------------------------------------------------------------------
@@ -12465,7 +13118,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - strsim 0.11.1
+        - strsim v0.11.1
             Repository: https://github.com/rapidfuzz/strsim-rs
 
     --------------------------------------------------------------------------------
@@ -12504,7 +13157,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - combine 4.6.8
+        - combine v4.6.8
             Repository: https://github.com/Marwes/combine
 
     --------------------------------------------------------------------------------
@@ -12542,7 +13195,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - shlex 2.0.1
+        - shlex v2.0.1
             Repository: https://github.com/comex/rust-shlex
 
     --------------------------------------------------------------------------------
@@ -12579,9 +13232,9 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - security-framework-sys 2.17.0
+        - security-framework-sys v2.17.0
             Repository: https://github.com/kornelski/rust-security-framework
-        - security-framework 3.7.0
+        - security-framework v3.7.0
             Repository: https://github.com/kornelski/rust-security-framework
 
     --------------------------------------------------------------------------------
@@ -12617,9 +13270,9 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - gif 0.13.3
+        - gif v0.13.3
             Repository: https://github.com/image-rs/image-gif
-        - gif 0.14.2
+        - gif v0.14.2
             Repository: https://github.com/image-rs/image-gif
 
     --------------------------------------------------------------------------------
@@ -12656,7 +13309,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - orbclient 0.3.55
+        - orbclient v0.3.55
             Repository: https://gitlab.redox-os.org/redox-os/orbclient
 
     --------------------------------------------------------------------------------
@@ -12693,7 +13346,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - aws-lc-sys 0.47.0
+        - aws-lc-sys v0.47.0
             Repository: https://github.com/aws/aws-lc-rs
 
     --------------------------------------------------------------------------------
@@ -12731,7 +13384,50 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - color_quant 1.1.0
+        - webbrowser v1.2.8
+            Repository: https://github.com/amodm/webbrowser-rs
+
+    --------------------------------------------------------------------------------
+    FULL LICENSE TEXT
+    --------------------------------------------------------------------------------
+
+    The MIT License (MIT)
+
+Copyright (c) 2015-2022 Amod Malviya
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+
+
+    ================================================================================
+    LICENSE: MIT License (MIT)
+    ================================================================================
+
+    USED BY THE FOLLOWING CRATES:
+    --------------------------------------------------------------------------------
+        - color_quant v1.1.0
             Repository: https://github.com/image-rs/color_quant.git
 
     --------------------------------------------------------------------------------
@@ -12768,9 +13464,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - same-file 1.0.6
+        - same-file v1.0.6
             Repository: https://github.com/BurntSushi/same-file
-        - winapi-util 0.1.11
+        - winapi-util v0.1.11
             Repository: https://github.com/BurntSushi/winapi-util
 
     --------------------------------------------------------------------------------
@@ -12807,7 +13503,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - redox_users 0.5.3
+        - redox_users v0.5.3
             Repository: https://gitlab.redox-os.org/redox-os/users
 
     --------------------------------------------------------------------------------
@@ -12845,7 +13541,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - arraydeque 0.5.1
+        - arraydeque v0.5.1
             Repository: https://github.com/andylokandy/arraydeque
 
     --------------------------------------------------------------------------------
@@ -12882,9 +13578,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - simplecss 0.2.2
+        - simplecss v0.2.2
             Repository: https://github.com/linebender/simplecss
-        - unicode-vo 0.1.0
+        - unicode-vo v0.1.0
             Repository: https://github.com/RazrFalcon/unicode-vo
 
     --------------------------------------------------------------------------------
@@ -12921,9 +13617,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - roxmltree 0.20.0
+        - roxmltree v0.20.0
             Repository: https://github.com/RazrFalcon/roxmltree
-        - roxmltree 0.21.2
+        - roxmltree v0.21.2
             Repository: https://github.com/RazrFalcon/roxmltree
 
     --------------------------------------------------------------------------------
@@ -12960,7 +13656,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - xmlwriter 0.1.0
+        - xmlwriter v0.1.0
             Repository: https://github.com/RazrFalcon/xmlwriter
 
     --------------------------------------------------------------------------------
@@ -12997,9 +13693,9 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - crossbeam-queue 0.3.14
+        - crossbeam-queue v0.3.14
             Repository: https://github.com/crossbeam-rs/crossbeam
-        - crossbeam-utils 0.8.23
+        - crossbeam-utils v0.8.23
             Repository: https://github.com/crossbeam-rs/crossbeam
 
     --------------------------------------------------------------------------------
@@ -13042,7 +13738,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - etagere 0.2.15
+        - etagere v0.2.15
             Repository: https://github.com/nical/etagere
 
     --------------------------------------------------------------------------------
@@ -13078,13 +13774,13 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - fontdb 0.23.0
+        - fontdb v0.23.0
             Repository: https://github.com/RazrFalcon/fontdb
-        - fontdb 0.24.0
+        - fontdb v0.24.0
             Repository: https://github.com/RazrFalcon/fontdb
-        - unicode-bidi-mirroring 0.4.0
+        - unicode-bidi-mirroring v0.4.0
             Repository: https://github.com/RazrFalcon/unicode-bidi-mirroring
-        - unicode-ccc 0.4.0
+        - unicode-ccc v0.4.0
             Repository: https://github.com/RazrFalcon/unicode-ccc
 
     --------------------------------------------------------------------------------
@@ -13121,7 +13817,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - async-broadcast 0.7.2
+        - async-broadcast v0.7.2
             Repository: https://github.com/smol-rs/async-broadcast
 
     --------------------------------------------------------------------------------
@@ -13158,7 +13854,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - cosmic-text 0.15.0
+        - cosmic-text v0.15.0
             Repository: https://github.com/pop-os/cosmic-text
 
     --------------------------------------------------------------------------------
@@ -13195,7 +13891,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - xkbcommon-dl 0.4.2
+        - xkbcommon-dl v0.4.2
             Repository: https://github.com/rust-windowing/xkbcommon-dl
 
     --------------------------------------------------------------------------------
@@ -13232,7 +13928,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - android-build 0.1.4
+        - android-build v0.1.4
             Repository: https://github.com/project-robius/android-build
 
     --------------------------------------------------------------------------------
@@ -13257,7 +13953,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - base64 0.23.1
+        - base64 v0.23.1
             Repository: https://github.com/marshallpierce/rust-base64
 
     --------------------------------------------------------------------------------
@@ -13294,9 +13990,9 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - harfrust 0.15.0
+        - harfrust v0.15.0
             Repository: https://github.com/harfbuzz/harfrust
-        - rustybuzz 0.20.1
+        - rustybuzz v0.20.1
             Repository: https://github.com/harfbuzz/rustybuzz
 
     --------------------------------------------------------------------------------
@@ -13334,7 +14030,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - weezl 0.1.12
+        - weezl v0.1.12
             Repository: https://github.com/image-rs/weezl
 
     --------------------------------------------------------------------------------
@@ -13372,7 +14068,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - crunchy 0.2.4
+        - crunchy v0.2.4
             Repository: https://github.com/eira-fransham/crunchy
 
     --------------------------------------------------------------------------------
@@ -13409,7 +14105,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - version_check 0.9.5
+        - version_check v0.9.5
             Repository: https://github.com/SergioBenitez/version_check
 
     --------------------------------------------------------------------------------
@@ -13444,7 +14140,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - quick-xml 0.41.0
+        - quick-xml v0.41.0
             Repository: https://github.com/tafia/quick-xml
 
     --------------------------------------------------------------------------------
@@ -13483,7 +14179,7 @@ THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - harfrust 0.3.2
+        - harfrust v0.3.2
             Repository: https://github.com/harfbuzz/harfrust
 
     --------------------------------------------------------------------------------
@@ -13521,7 +14217,7 @@ SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - hashlink 0.11.1
+        - hashlink v0.11.1
             Repository: https://github.com/djc/hashlink
 
     --------------------------------------------------------------------------------
@@ -13562,7 +14258,7 @@ DEALINGS IN THE SOFTWARE.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - option-ext 0.2.0
+        - option-ext v0.2.0
             Repository: https://github.com/soc/option-ext.git
 
     --------------------------------------------------------------------------------
@@ -13951,7 +14647,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - unicode-ident 1.0.26
+        - unicode-ident v1.0.26
             Repository: https://github.com/dtolnay/unicode-ident
 
     --------------------------------------------------------------------------------
@@ -14006,7 +14702,7 @@ authorization of the copyright holder.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - unicode-properties 0.1.5
+        - unicode-properties v0.1.5
             Repository: https://github.com/unicode-rs/unicode-properties
 
     --------------------------------------------------------------------------------
@@ -14061,41 +14757,41 @@ authorization of the copyright holder.
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - icu_collections 2.4.0
+        - icu_collections v2.4.0
             Repository: https://github.com/unicode-org/icu4x
-        - icu_locale_core 2.4.0
+        - icu_locale_core v2.4.0
             Repository: https://github.com/unicode-org/icu4x
-        - icu_normalizer 2.4.0
+        - icu_normalizer v2.4.0
             Repository: https://github.com/unicode-org/icu4x
-        - icu_normalizer_data 2.4.0
+        - icu_normalizer_data v2.4.0
             Repository: https://github.com/unicode-org/icu4x
-        - icu_properties 2.4.0
+        - icu_properties v2.4.0
             Repository: https://github.com/unicode-org/icu4x
-        - icu_properties_data 2.4.0
+        - icu_properties_data v2.4.0
             Repository: https://github.com/unicode-org/icu4x
-        - icu_provider 2.4.0
+        - icu_provider v2.4.0
             Repository: https://github.com/unicode-org/icu4x
-        - litemap 0.8.3
+        - litemap v0.8.3
             Repository: https://github.com/unicode-org/icu4x
-        - potential_utf 0.1.6
+        - potential_utf v0.1.6
             Repository: https://github.com/unicode-org/icu4x
-        - tinystr 0.8.5
+        - tinystr v0.8.5
             Repository: https://github.com/unicode-org/icu4x
-        - writeable 0.6.4
+        - writeable v0.6.4
             Repository: https://github.com/unicode-org/icu4x
-        - yoke-derive 0.8.4
+        - yoke-derive v0.8.4
             Repository: https://github.com/unicode-org/icu4x
-        - yoke 0.8.4
+        - yoke v0.8.4
             Repository: https://github.com/unicode-org/icu4x
-        - zerofrom-derive 0.1.8
+        - zerofrom-derive v0.1.8
             Repository: https://github.com/unicode-org/icu4x
-        - zerofrom 0.1.8
+        - zerofrom v0.1.8
             Repository: https://github.com/unicode-org/icu4x
-        - zerotrie 0.2.5
+        - zerotrie v0.2.5
             Repository: https://github.com/unicode-org/icu4x
-        - zerovec-derive 0.11.7
+        - zerovec-derive v0.11.7
             Repository: https://github.com/unicode-org/icu4x
-        - zerovec 0.11.9
+        - zerovec v0.11.9
             Repository: https://github.com/unicode-org/icu4x
 
     --------------------------------------------------------------------------------
@@ -14157,7 +14853,7 @@ ICU 1.8.1 to ICU 57.1 © 1995-2016 International Business Machines Corporation a
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - slotmap 1.1.1
+        - slotmap v1.1.1
             Repository: https://github.com/orlp/slotmap
 
     --------------------------------------------------------------------------------
@@ -14192,9 +14888,9 @@ the following restrictions:
 
     USED BY THE FOLLOWING CRATES:
     --------------------------------------------------------------------------------
-        - foldhash 0.1.5
+        - foldhash v0.1.5
             Repository: https://github.com/orlp/foldhash
-        - foldhash 0.2.0
+        - foldhash v0.2.0
             Repository: https://github.com/orlp/foldhash
 
     --------------------------------------------------------------------------------
@@ -14221,7 +14917,10 @@ the following restrictions:
 
 3. This notice may not be removed or altered from any source distribution.
 
-
 ================================================================================
-END OF THIRD-PARTY LICENSE NOTICES
+END OF LICENSE NOTICES
+================================================================================
+
+Generated automatically by cargo-about.
+Do not edit this file manually.
 ================================================================================

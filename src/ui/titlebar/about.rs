@@ -65,7 +65,7 @@ pub fn view(app: &App) -> Element<'_, Message> {
             logo,
             text("CheckPatt").size(28),
             text(format!("Version: {}", env!("CARGO_PKG_VERSION"))),
-            text("com.potato.CheckPatt"),
+            text(format!("Application ID: {}", crate::APPLICATION_ID)),
             text("Creator: Balx13 (Balázs André)"),
             row![
                 text("Checkpatt is under "),
