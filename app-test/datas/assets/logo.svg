@@ -1,0 +1,42 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="256"
+     height="256"
+     viewBox="0 0 256 256">
+
+  <defs>
+    <clipPath id="iconClip">
+      <rect width="256" height="256" rx="42"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#iconClip)">
+    <rect width="256" height="256" fill="#292929"/>
+
+    <path d="
+      M 110 69
+      H 78
+      C 55 69 43 84 43 106
+      V 126
+      C 43 148 55 163 78 163
+      H 110"
+          fill="none"
+          stroke="#F7F5EF"
+          stroke-width="20"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+    <path d="
+      M 151 207
+      V 79
+      H 178
+      C 206 79 219 93 219 116
+      C 219 139 206 153 178 153
+      H 151"
+          fill="none"
+          stroke="#F7F5EF"
+          stroke-width="20"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+  </g>
+</svg>

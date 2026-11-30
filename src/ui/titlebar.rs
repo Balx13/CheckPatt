@@ -1,14 +1,16 @@
+pub mod about;
+
 use iced::{
     widget::{button, container, text},
     Background, Border, Color, Element, Length,
 };
 
 use crate::app::App;
-use crate::ui::messages::Message;
+use crate::ui::messages::{Message, About};
 use iced_aw::{menu_bar, menu};
 
 #[derive(Clone, Copy)]
-struct TitlebarStyle {
+pub struct TitlebarStyle {
     background: Color,
     text: Color,
     hover: Color,
@@ -34,7 +36,7 @@ impl TitlebarStyle {
         }
     }
 
-    fn menu_button<'a>(&self, label: &'a str, msg: Message) -> button::Button<'a, Message> {
+    pub fn menu_button<'a>(&self, label: &'a str, msg: Message) -> button::Button<'a, Message> {
         let style = *self;
         button(
             container(text(label)
@@ -69,11 +71,20 @@ pub fn view(app: &App) -> Element<'_, Message> {
         (
             style.menu_button("View", Message::None),
             menu!(
-                (style.menu_button("Mode", Message::None))
+                (
+                    style.menu_button("Mode", Message::None)
+                )
             ).max_width(style.submenu_max_width).close_on_item_click(false).offset(style.menu_button_height / 2.0)
         ),
 
-        (style.menu_button("Help", Message::None))
+        (
+            style.menu_button("Help", Message::None),
+            menu!(
+            (
+                style.menu_button("About", Message::AboutWindow(About::ShowAbout))
+            )
+        ).max_width(style.submenu_max_width).close_on_item_click(false).offset(style.menu_button_height / 2.0)
+        )
     )
         .style(move |_theme, _status| iced_aw::style::menu_bar::Style {
             bar_background: style.background.into(),

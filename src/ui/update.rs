@@ -17,14 +17,54 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
 
+use iced::Task;
 use crate::app::App;
-use crate::ui::messages::Message;
+use crate::ui::messages::{Message, About};
 
 impl App {
-    pub fn update(&mut self, message: Message) {
+    pub fn update(
+        &mut self,
+        message: Message,
+    ) -> iced::Task<Message> {
         match message {
             Message::None => {},
             Message::TabSelected(tab ) => { self.active_tab = tab; },
+
+            Message::WindowClosed(window) => {
+                if Some(window) == self.window_ids.main { return iced::exit(); }
+                if Some(window) == self.window_ids.about { self.window_ids.about = None; }
+            },
+
+            Message::AboutWindow(About::ShowAbout) => {
+                if self.window_ids.about.is_none() {
+                    let (id, open_task) = iced::window::open(
+                        iced::window::Settings {
+                            size: iced::Size::new(600.0, 500.0),
+                            icon: Some(self.window_icon.clone()),
+                            ..iced::window::Settings::default()
+                        }
+                    );
+
+                    self.window_ids.about = Some(id);
+
+                    return open_task.map(|_| Message::None);
+                }
+            },
+            Message::AboutWindow(About::ToggleThirdPartyLicenses) => {
+                self.about_window.show_third_party_licenses =
+                    !self.about_window.show_third_party_licenses
+            },
+
+            Message::AboutWindow(About::OpenGplv3License) => {
+                let _ = webbrowser::open(self.about_window.gplv3url.as_str());
+            },
+            Message::AboutWindow(About::OpenThirdPartyLicensesOnline) => {
+                let _ = webbrowser::open(self.about_window.thirdpartyurl.as_str());
+            }
+
+            _ => {}
         };
+
+        Task::none()
     }
 }

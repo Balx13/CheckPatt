@@ -27,11 +27,15 @@ use iced::{
     Element,
     Length,
     Background,
-    widget::{container, column}}
+    widget::{container, column, text}}
 ;
 
 impl App {
-    pub fn view(&self) -> Element<'_, Message> {
+    pub fn view(&self, window: iced::window::Id) -> Element<'_, Message> {
+
+        if self.window_ids.about == Some(window) {
+            return titlebar::about::view(&self)
+        }
         container(
         column![
             titlebar::view(&self),
@@ -40,11 +44,15 @@ impl App {
             .height(Length::Fill))
             .width(Length::Fill)
             .height(Length::Fill)
-            .style(|_| container::Style {
-                background: Some(Background::Color(self.palette().background.into())),
-                text_color: Some(self.palette().letters.into()),
-                ..Default::default()
-            })
+            .style(default_style(&self))
             .into()
+    }
+}
+
+pub fn default_style<'a>(app: &'a App) -> impl Fn(&iced::Theme) -> container::Style + 'a {
+    |_| container::Style {
+        background: Some(Background::Color(app.palette().background.into())),
+        text_color: Some(app.palette().letters.into()),
+        ..Default::default()
     }
 }

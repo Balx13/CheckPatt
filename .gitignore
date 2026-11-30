@@ -1,4 +1,3 @@
 /target
 /.idea
-/app-test
-/app-test/*
+/app-test/CheckPatt.exe

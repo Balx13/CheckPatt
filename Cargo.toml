@@ -8,11 +8,36 @@ license = "GPL-3.0-or-later"
 members = ["xtask"]
 
 [dependencies]
-iced = { version = "0.14.0", features = ["svg"] }
+iced = { version = "0.14.0", features = ["svg", "advanced"] }
 ron = "0.12"
 serde = { version = "1", features = ["derive"] }
+serde_json = "1.0.154"
 dark-light = "3.0.0"
 rand = "0.10.3"
 toml = "1.1.8"
 directories = "6.0.0" 
 iced_aw = {version = "0.14.1", features = ["full"]}
+resvg = "0.50.0"
+webbrowser = "1.2.8"
+shakmaty = "0.30.3"
+shakmaty-syzygy = "0.28.1"
+shakmaty-uci = "0.2.0"
+
+# Jelenleg még nem biztos hogy kellenek, de a jövőben (magyarul max 2027 januárig) valszeg kelleni fognak
+
+chrono = "0.4.45"
+rpgn = "0.8.1"
+reqwest = "0.13.5"
+tokio = "1.54.1"
+pgn-reader = "0.29.2"
+anyhow = "1.0.105"
+sqlx = "0.9.1"
+tracing = "0.1.44"
+thiserror = "2.0.21"
+config = "0.15.27"
+
+dotenvy = "0.15.7"
+futures = "0.3.34"
+clap = "4.6.10"
+
+lichess-api = "1.0.0"

@@ -19,8 +19,8 @@ use std::fs;
 use std::path::PathBuf;
 use iced::widget::svg;
 use crate::app::themes::Theme;
-use crate::app::assets::Icons;
 use super::ThemeSettings;
+
 
 pub fn themes(prefix_path: &PathBuf) -> Result<Vec<Theme>, Box<dyn std::error::Error>> {
     let path = prefix_path.join("themes.ron").to_str().unwrap().to_string();
@@ -44,5 +44,35 @@ pub fn installtoml() -> Result<bool, Box<dyn std::error::Error>> {
 pub fn assets(prefix_path: &PathBuf, asset_file: &str) -> svg::Handle {
     let path = prefix_path.join(asset_file).to_str().unwrap().to_string();
     svg::Handle::from_path(path)
+}
 
+pub fn txts(prefix_path: &PathBuf, txt_file: &str) -> std::io::Result<String> {
+    let path = prefix_path.join(txt_file).to_str().unwrap().to_string();
+    fs::read_to_string(path)
+}
+
+
+pub fn window_icon(
+    prefix_path: &PathBuf,
+) -> Result<iced::window::Icon, Box<dyn std::error::Error>> {
+
+    let path = prefix_path.join("logo.svg");
+    let svg_data = fs::read(path)?;
+
+    let tree = resvg::usvg::Tree::from_data(
+        &svg_data,
+        &resvg::usvg::Options::default(),
+    )?;
+
+    let size = 64;
+    let mut pixmap = resvg::tiny_skia::Pixmap::new(size, size).unwrap();
+
+    let scale = (size as f32 / tree.size().width())
+        .min(size as f32 / tree.size().height());
+
+    let transform = resvg::tiny_skia::Transform::from_scale(scale, scale);
+
+    resvg::render(&tree, transform, &mut pixmap.as_mut());
+
+    Ok(iced::window::icon::from_rgba(pixmap.data().to_vec(), size, size, )?)
 }

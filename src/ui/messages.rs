@@ -25,5 +25,18 @@ pub enum TabId {
 #[derive(Debug, Clone)]
 pub enum Message {
     TabSelected(TabId),
-    None
+    None,
+
+    AboutWindow(About),
+
+    WindowClosed(iced::window::Id),
+}
+
+#[derive(Debug, Clone)]
+pub enum About {
+    ShowAbout,
+    ToggleThirdPartyLicenses,
+
+    OpenGplv3License,
+    OpenThirdPartyLicensesOnline,
 }

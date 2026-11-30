@@ -16,8 +16,10 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
-mod view;
-mod update;
 pub mod messages;
-mod titlebar;
-mod sidebar;
+pub mod sidebar;
+pub mod titlebar;
+pub mod update;
+pub mod view;
+mod widgets;
+mod third_party_licenses;

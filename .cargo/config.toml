@@ -1,2 +1,3 @@
 [alias]
-devrun = "run --quiet --package xtask --"
+devrun = "run --quiet --package xtask --" # A futtatható fájlt átmásolja az app-test mappába, és onnan futtatja
+license = "about generate -o THIRD-PARTY-LICENSES.txt about.hbs" # cargo-about
